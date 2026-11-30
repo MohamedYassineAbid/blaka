@@ -1,0 +1,34 @@
+# --- Data ---
+# Raw dataset zips/CSVs (dataset/) and the train/val/test splits (data/splits/) ARE committed
+# (the Zindi data is publicly available). yolo_data/ is regenerated from the zips by the notebooks.
+yolo_data/
+
+# --- Weights / runs ---
+*.pt
+*.pth
+*.onnx
+*.keras
+# Weights the final pipeline needs are committed, so nothing has to be retrained
+!models/Matricule_Yolov11m.pt
+!models/plate_zindi_ft.pt
+!models/crnn_plate.pt
+!models/yolo11m.pt
+runs/
+# Cached results are committed (small); big/stale folders are not. *.pt above keeps training weights out.
+outputs/video/
+outputs/video_old_labels/
+outputs/demo/
+
+# --- Env / secrets ---
+.venv/
+venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.claude/settings.local.json
+
+# --- Presentation / report sources (only the compiled report PDF is pushed) ---
+presentation/
+docs/report/*
+!docs/report/main.pdf

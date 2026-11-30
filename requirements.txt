@@ -1,0 +1,19 @@
+# Verified on 2026-11-30: Linux, Python 3.14.4.
+# torch is installed separately (pick ONE):
+#   CPU:              pip install torch==2.15.0+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+#   GPU (CUDA 13.2):  pip install torch==2.15.0+cu132 torchvision==0.29.2+cu132 --index-url https://download.pytorch.org/whl/cu132
+#                     (verified on a GTX 1650, driver 595, CUDA 13.2)
+ultralytics==8.4.223
+lap==0.5.14                  # ByteTrack association (video)
+easyocr==1.7.2
+opencv-python-headless==5.1.0.95
+numpy==2.5.4
+pandas==3.1.1
+pillow==13.0.0
+scipy==1.18.1
+scikit-image==0.26.0
+matplotlib==3.11.2
+# notebooks
+ipykernel==7.4.0
+nbstripout==0.9.2
+nbconvert==7.17.2
