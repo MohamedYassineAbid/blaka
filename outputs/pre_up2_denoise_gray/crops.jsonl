@@ -1,0 +1,764 @@
+{"pred": "3999N", "raw": "3999N", "format": "rs_nt", "ocr_conf": 0.5881850719451904, "low_conf": false, "frags": ["3999"], "t_ocr": 0.16239104600026621, "img_id": "0.jpg"}
+{"pred": "", "raw": "8086T128", "format": null, "ocr_conf": 0.3571690227078479, "low_conf": false, "frags": ["`8086 تنن 128"], "t_ocr": 0.35824715600028867, "img_id": "1.jpg"}
+{"pred": "", "raw": "3458T94", "format": null, "ocr_conf": 0.22496110109328815, "low_conf": false, "frags": ["3458ف94"], "t_ocr": 0.4343160549979075, "img_id": "10.jpg"}
+{"pred": "", "raw": "6719T133", "format": null, "ocr_conf": 0.4624596460498197, "low_conf": false, "frags": ["6719 تونن 133"], "t_ocr": 0.3612526029974106, "img_id": "100.jpg"}
+{"pred": "", "raw": "5979T68", "format": null, "ocr_conf": 0.5085119879853861, "low_conf": false, "frags": ["5979 تونش 68"], "t_ocr": 0.4100432719969831, "img_id": "101.jpg"}
+{"pred": "106T2131", "raw": "106T2131", "format": "tunis", "ocr_conf": 0.6757067082767002, "low_conf": false, "frags": ["106", "تونىت", "2131"], "t_ocr": 0.5835636550000345, "img_id": "102.jpg"}
+{"pred": "117T2655", "raw": "117T2655", "format": "tunis", "ocr_conf": 0.3119450807571411, "low_conf": false, "frags": ["انن 117", "26٥5"], "t_ocr": 0.3932275570005004, "img_id": "103.jpg"}
+{"pred": "58T88", "raw": "58T88", "format": "tunis", "ocr_conf": 0.5637609230073586, "low_conf": false, "frags": ["58", "88 88"], "t_ocr": 0.32944442199732293, "img_id": "104.jpg"}
+{"pred": "93T5599", "raw": "93T5599", "format": "tunis", "ocr_conf": 0.9172117062658743, "low_conf": false, "frags": ["تونىن 93", "5599"], "t_ocr": 0.38677838099829387, "img_id": "105.jpg"}
+{"pred": "", "raw": "", "format": null, "ocr_conf": 0.0, "low_conf": false, "frags": [], "t_ocr": 0.07918670499930158, "img_id": "107.jpg"}
+{"pred": "", "raw": "9733T127", "format": null, "ocr_conf": 0.5391512902282481, "low_conf": false, "frags": ["9733 تونى 127"], "t_ocr": 0.3441541540014441, "img_id": "108.jpg"}
+{"pred": "237T121", "raw": "237T121", "format": "tunis", "ocr_conf": 0.8188424588443599, "low_conf": false, "frags": ["237 تونن 121"], "t_ocr": 0.2872676759980095, "img_id": "109.jpg"}
+{"pred": "96T6557", "raw": "96T6557", "format": "tunis", "ocr_conf": 0.702108288169696, "low_conf": false, "frags": ["96", "6557"], "t_ocr": 0.33180055399861885, "img_id": "11.jpg"}
+{"pred": "172T9314", "raw": "172T9314", "format": "tunis", "ocr_conf": 0.9853050882704657, "low_conf": false, "frags": ["172", "تونىن", "9314"], "t_ocr": 0.4910438229999272, "img_id": "110.jpg"}
+{"pred": "", "raw": "8269T152", "format": null, "ocr_conf": 0.5023326630398465, "low_conf": false, "frags": ["8269 تونت 152"], "t_ocr": 0.4723300930018013, "img_id": "111.jpg"}
+{"pred": "", "raw": "02739295N", "format": null, "ocr_conf": 0.21131183686406893, "low_conf": false, "frags": ["02739295"], "t_ocr": 0.2914265779982088, "img_id": "112.jpg"}
+{"pred": "188T956", "raw": "188T956", "format": "tunis", "ocr_conf": 0.9977506395966669, "low_conf": false, "frags": ["188", "تونس", "956"], "t_ocr": 0.45869410399973276, "img_id": "113.jpg"}
+{"pred": "179T712", "raw": "179T712", "format": "tunis", "ocr_conf": 0.12961341440677643, "low_conf": false, "frags": ["179", "تونىن", "712["], "t_ocr": 0.40014167400295264, "img_id": "114.jpg"}
+{"pred": "169T9685", "raw": "169T9685", "format": "tunis", "ocr_conf": 0.9827518068783738, "low_conf": false, "frags": ["169", "نس", "9685"], "t_ocr": 0.5091961350008205, "img_id": "115.jpg"}
+{"pred": "", "raw": "3230T161", "format": null, "ocr_conf": 0.4939914630635646, "low_conf": false, "frags": ["3230 تونسن 161"], "t_ocr": 0.2563991030001489, "img_id": "116.jpg"}
+{"pred": "1N", "raw": "1N", "format": "rs_nt", "ocr_conf": 0.9809009291232975, "low_conf": false, "frags": ["1"], "t_ocr": 0.22389859200120554, "img_id": "117.jpg"}
+{"pred": "155T5255", "raw": "155T5255", "format": "tunis", "ocr_conf": 0.9016085863113403, "low_conf": false, "frags": ["155", "5255"], "t_ocr": 0.2649839260011504, "img_id": "118.jpg"}
+{"pred": "137T5115", "raw": "137T5115", "format": "tunis", "ocr_conf": 0.5005854955330779, "low_conf": false, "frags": ["بسن 137", ";5115"], "t_ocr": 0.3124773240015202, "img_id": "119.jpg"}
+{"pred": "156T2325", "raw": "156T2325", "format": "tunis", "ocr_conf": 0.7462144195402818, "low_conf": false, "frags": ["تونن 156", "2325"], "t_ocr": 0.3487404220031749, "img_id": "12.jpg"}
+{"pred": "189T9885", "raw": "189T9885", "format": "tunis", "ocr_conf": 0.5921115404294718, "low_conf": false, "frags": ["189", "9885"], "t_ocr": 0.2724199629992654, "img_id": "120.jpg"}
+{"pred": "", "raw": "5039T120", "format": null, "ocr_conf": 0.6023114030308083, "low_conf": false, "frags": ["5039 تونن120"], "t_ocr": 0.32927612499770476, "img_id": "122.jpg"}
+{"pred": "", "raw": "6559T121", "format": null, "ocr_conf": 0.6438544412076327, "low_conf": false, "frags": ["6559 تونن121|"], "t_ocr": 0.3040558350003266, "img_id": "123.jpg"}
+{"pred": "145T5368", "raw": "145T5368", "format": "tunis", "ocr_conf": 0.7267518210228013, "low_conf": false, "frags": ["145", "5368 تونن"], "t_ocr": 0.39190708399837604, "img_id": "124.jpg"}
+{"pred": "5T559", "raw": "5T559", "format": "tunis", "ocr_conf": 0.22337669771521015, "low_conf": false, "frags": ["٥", "٥٥9"], "t_ocr": 0.2702505070010375, "img_id": "125.jpg"}
+{"pred": "68T3759", "raw": "68T3759", "format": "tunis", "ocr_conf": 0.4084094223825638, "low_conf": false, "frags": ["68", "تونىن ر", "3759"], "t_ocr": 0.5675038270019286, "img_id": "127.jpg"}
+{"pred": "19T7", "raw": "19T7", "format": "tunis", "ocr_conf": 0.3124218106110154, "low_conf": false, "frags": [".19", ":7."], "t_ocr": 0.3470930090006732, "img_id": "128.jpg"}
+{"pred": "", "raw": "5770T125", "format": null, "ocr_conf": 0.3578652939885086, "low_conf": false, "frags": ["5770 تون 125"], "t_ocr": 0.25170380900090095, "img_id": "129.jpg"}
+{"pred": "182T2759", "raw": "182T2759", "format": "tunis", "ocr_conf": 0.6735129356384277, "low_conf": false, "frags": ["ن182", "2759"], "t_ocr": 0.29297754499930306, "img_id": "13.jpg"}
+{"pred": "165T6025", "raw": "165T6025", "format": "tunis", "ocr_conf": 0.576829628212878, "low_conf": false, "frags": ["165", "تونىن", "6025"], "t_ocr": 0.460657406001701, "img_id": "130.jpg"}
+{"pred": "5T93", "raw": "5T93", "format": "tunis", "ocr_conf": 0.8526107327683441, "low_conf": false, "frags": ["٥", "93"], "t_ocr": 0.3046144430009008, "img_id": "131.jpg"}
+{"pred": "86T97", "raw": "86T97", "format": "tunis", "ocr_conf": 0.20872161533998876, "low_conf": false, "frags": ["86", "ن", "5&97"], "t_ocr": 0.5181304770012503, "img_id": "132.jpg"}
+{"pred": "5T615", "raw": "5T615", "format": "tunis", "ocr_conf": 0.03940552473068237, "low_conf": false, "frags": ["٥", "ل٦١٥"], "t_ocr": 0.42788291900069453, "img_id": "134.jpg"}
+{"pred": "7T895", "raw": "7T895", "format": "tunis", "ocr_conf": 0.07898981849035187, "low_conf": false, "frags": ["7ن165[", "895]"], "t_ocr": 0.42997008900056244, "img_id": "135.jpg"}
+{"pred": "114T7304", "raw": "114T7304", "format": "tunis", "ocr_conf": 0.32062269010912137, "low_conf": false, "frags": ["زنن 114ا", "7304"], "t_ocr": 0.4061600519999047, "img_id": "136.jpg"}
+{"pred": "37T3019", "raw": "37T3019", "format": "tunis", "ocr_conf": 0.34713068888032894, "low_conf": false, "frags": [":37", "3019. تونن"], "t_ocr": 0.47656217500116327, "img_id": "137.jpg"}
+{"pred": "115T0064", "raw": "115T0064", "format": "tunis", "ocr_conf": 0.35294148325920105, "low_conf": false, "frags": ["115", "نن", "0064"], "t_ocr": 0.4188933879995602, "img_id": "138.jpg"}
+{"pred": "", "raw": "5170T90", "format": null, "ocr_conf": 0.606570714452215, "low_conf": false, "frags": ["5170 تونن 90"], "t_ocr": 0.3654245979996631, "img_id": "139.jpg"}
+{"pred": "85T3827", "raw": "85T3827", "format": "tunis", "ocr_conf": 0.32767374661449716, "low_conf": false, "frags": ["85", "3827 تونن"], "t_ocr": 0.45479190700280014, "img_id": "14.jpg"}
+{"pred": "112T6988", "raw": "112T6988", "format": "tunis", "ocr_conf": 0.9861495323989112, "low_conf": false, "frags": ["112", "6988"], "t_ocr": 0.3533762219994969, "img_id": "140.jpg"}
+{"pred": "68T6341", "raw": "68T6341", "format": "tunis", "ocr_conf": 0.30888381600379944, "low_conf": false, "frags": ["68", "نىن", "6341"], "t_ocr": 0.40714771900093183, "img_id": "141.jpg"}
+{"pred": "90T4636", "raw": "90T4636", "format": "tunis", "ocr_conf": 0.6288063914544212, "low_conf": false, "frags": ["90", "تونىت", "4636"], "t_ocr": 0.615857282999059, "img_id": "142.jpg"}
+{"pred": "141T13", "raw": "141T13", "format": "tunis", "ocr_conf": 0.2622837371837022, "low_conf": false, "frags": ["141", "تونىن", "13"], "t_ocr": 0.4273705650011834, "img_id": "143.jpg"}
+{"pred": "", "raw": "7519T181", "format": null, "ocr_conf": 0.7426546162712996, "low_conf": false, "frags": ["7519 تون 181"], "t_ocr": 0.280498872998578, "img_id": "144.jpg"}
+{"pred": "106T9514", "raw": "106T9514", "format": "tunis", "ocr_conf": 0.4858787953853607, "low_conf": false, "frags": ["106", "تونس", "9514"], "t_ocr": 0.6537980379980581, "img_id": "145.jpg"}
+{"pred": "653053N", "raw": "653053N", "format": "rs_nt", "ocr_conf": 0.061670396076211796, "low_conf": false, "frags": ["S653053ن"], "t_ocr": 0.6075635499983036, "img_id": "146.jpg"}
+{"pred": "", "raw": "9270T155", "format": null, "ocr_conf": 0.5188356776894749, "low_conf": false, "frags": ["9270 تونس 155"], "t_ocr": 0.37430621000021347, "img_id": "148.jpg"}
+{"pred": "191T9338", "raw": "191T9338", "format": "tunis", "ocr_conf": 0.9968637228012085, "low_conf": false, "frags": ["191", "تونىت", "9338"], "t_ocr": 0.5087221239991777, "img_id": "149.jpg"}
+{"pred": "164T9653", "raw": "164T9653", "format": "tunis", "ocr_conf": 0.4202166795730591, "low_conf": false, "frags": ["164", "تونىن", "9653"], "t_ocr": 0.5037180179970164, "img_id": "150.jpg"}
+{"pred": "", "raw": "148T72903", "format": null, "ocr_conf": 0.20518821367948206, "low_conf": false, "frags": ["148", ":72903"], "t_ocr": 0.32363191900003585, "img_id": "151.jpg"}
+{"pred": "90T9848", "raw": "90T9848", "format": "tunis", "ocr_conf": 0.9898409247398376, "low_conf": false, "frags": ["90", "س", "9848"], "t_ocr": 0.48572479900030885, "img_id": "152.jpg"}
+{"pred": "37T9170", "raw": "37T9170", "format": "tunis", "ocr_conf": 0.6778781512649352, "low_conf": false, "frags": ["37", "زنىن", "9170"], "t_ocr": 0.4545732379992842, "img_id": "153.jpg"}
+{"pred": "", "raw": "1957T160", "format": null, "ocr_conf": 0.3946102947014967, "low_conf": false, "frags": ["1957 تون160"], "t_ocr": 0.2683955450011126, "img_id": "156.jpg"}
+{"pred": "31T8115", "raw": "31T8115", "format": "tunis", "ocr_conf": 0.2851389215786467, "low_conf": false, "frags": ["31", "8115"], "t_ocr": 0.27646800100046676, "img_id": "157.jpg"}
+{"pred": "193T1", "raw": "193T1", "format": "tunis", "ocr_conf": 0.35805131214169705, "low_conf": false, "frags": ["193", "٥9 ا تونىن", "1"], "t_ocr": 0.5187149199991836, "img_id": "158.jpg"}
+{"pred": "", "raw": "8217T142", "format": null, "ocr_conf": 0.8115691574934091, "low_conf": false, "frags": ["8217 تونن 142."], "t_ocr": 0.33524253300129203, "img_id": "159.jpg"}
+{"pred": "159T570", "raw": "159T570", "format": "tunis", "ocr_conf": 0.4121589785573596, "low_conf": false, "frags": ["159", "570"], "t_ocr": 0.2704987489996711, "img_id": "16.jpg"}
+{"pred": "", "raw": "4951T73", "format": null, "ocr_conf": 0.0946044731088319, "low_conf": false, "frags": ["4951 وس 73"], "t_ocr": 0.44347193900102866, "img_id": "160.jpg"}
+{"pred": "135T2146", "raw": "135T2146", "format": "tunis", "ocr_conf": 0.45412516593933105, "low_conf": false, "frags": ["135", "وش", "2146"], "t_ocr": 0.41986853500202415, "img_id": "161.jpg"}
+{"pred": "194T735", "raw": "194T735", "format": "tunis", "ocr_conf": 0.9999601501329547, "low_conf": false, "frags": ["194", "نون", "735"], "t_ocr": 0.4345483029974275, "img_id": "163.jpg"}
+{"pred": "715N", "raw": "715N", "format": "rs_nt", "ocr_conf": 0.06727272599317786, "low_conf": false, "frags": ["[", "71٥"], "t_ocr": 0.41393134700047085, "img_id": "164.jpg"}
+{"pred": "", "raw": "8576T11", "format": null, "ocr_conf": 0.444010835694267, "low_conf": false, "frags": ["8576 توش 2 11"], "t_ocr": 0.39694704999783426, "img_id": "165.jpg"}
+{"pred": "75T652", "raw": "75T652", "format": "tunis", "ocr_conf": 0.7976484129760734, "low_conf": false, "frags": ["7٥", "تونىت", "652"], "t_ocr": 0.519743605000258, "img_id": "166.jpg"}
+{"pred": "975T566", "raw": "975T566", "format": "tunis", "ocr_conf": 0.18767808961895735, "low_conf": false, "frags": ["٩٧٥", "566"], "t_ocr": 0.25913441800003056, "img_id": "167.jpg"}
+{"pred": "0T1901", "raw": "0T1901", "format": "tunis", "ocr_conf": 0.5951436286105029, "low_conf": false, "frags": ["/0", "1901 تونىز"], "t_ocr": 0.36701832600010675, "img_id": "169.jpg"}
+{"pred": "", "raw": "185372612N", "format": null, "ocr_conf": 0.133380943857834, "low_conf": false, "frags": ["185372612"], "t_ocr": 0.26469988000098965, "img_id": "17.jpg"}
+{"pred": "03T5", "raw": "03T5", "format": "tunis", "ocr_conf": 0.08015575665952962, "low_conf": false, "frags": [".03", "I٥{"], "t_ocr": 0.3848716050015355, "img_id": "170.jpg"}
+{"pred": "101T2", "raw": "101T2", "format": "tunis", "ocr_conf": 0.23470972477689414, "low_conf": false, "frags": ["101", "تونن", "25[2"], "t_ocr": 0.44184796899935463, "img_id": "171.jpg"}
+{"pred": "7T2", "raw": "7T2", "format": "tunis", "ocr_conf": 0.6310101605640163, "low_conf": false, "frags": ["7 0", "و", "6 5 2"], "t_ocr": 0.46259124299831456, "img_id": "172.jpg"}
+{"pred": "7N", "raw": "7N", "format": "rs_nt", "ocr_conf": 0.011785431677945272, "low_conf": false, "frags": ["قت7نذ"], "t_ocr": 0.39593252499980736, "img_id": "173.jpg"}
+{"pred": "", "raw": "6719T133", "format": null, "ocr_conf": 0.5477830520246182, "low_conf": false, "frags": ["6719 تونن133"], "t_ocr": 0.3348018319993571, "img_id": "176.jpg"}
+{"pred": "142T7100", "raw": "142T7100", "format": "tunis", "ocr_conf": 0.4366563081267232, "low_conf": false, "frags": ["توض 142", "7100"], "t_ocr": 0.4227033189999929, "img_id": "177.jpg"}
+{"pred": "128T9146", "raw": "128T9146", "format": "tunis", "ocr_conf": 0.4204442770041557, "low_conf": false, "frags": ["128", "ونىن", "9146'"], "t_ocr": 0.4831467559997691, "img_id": "178.jpg"}
+{"pred": "12T7105", "raw": "12T7105", "format": "tunis", "ocr_conf": 0.3213245123072285, "low_conf": false, "frags": ["12?", "رن", "7105"], "t_ocr": 0.5889635419989645, "img_id": "179.jpg"}
+{"pred": "", "raw": "3222T153", "format": null, "ocr_conf": 0.36467744864703205, "low_conf": false, "frags": ["3222 ونت 153"], "t_ocr": 0.33683107099932386, "img_id": "18.jpg"}
+{"pred": "", "raw": "9345T100", "format": null, "ocr_conf": 0.5562455294657189, "low_conf": false, "frags": ["9345 تون 100"], "t_ocr": 0.4178669829998398, "img_id": "181.jpg"}
+{"pred": "", "raw": "9116T173", "format": null, "ocr_conf": 0.48905221465049475, "low_conf": false, "frags": ["9116 تونن 173"], "t_ocr": 0.27811439400102245, "img_id": "182.jpg"}
+{"pred": "", "raw": "3294T163", "format": null, "ocr_conf": 0.7323247412804218, "low_conf": false, "frags": ["3294 تونت 163"], "t_ocr": 0.5495451799979492, "img_id": "183.jpg"}
+{"pred": "529T69", "raw": "529T69", "format": "tunis", "ocr_conf": 0.9092418397185907, "low_conf": false, "frags": ["529تونس69"], "t_ocr": 0.34833005699692876, "img_id": "184.jpg"}
+{"pred": "39T5090", "raw": "39T5090", "format": "tunis", "ocr_conf": 0.6220088601112366, "low_conf": false, "frags": ["39", "5090"], "t_ocr": 0.31616291599857504, "img_id": "185.jpg"}
+{"pred": "94T573", "raw": "94T573", "format": "tunis", "ocr_conf": 0.9864452433238946, "low_conf": false, "frags": ["94", "تونى", "573"], "t_ocr": 0.6467758840008173, "img_id": "187.jpg"}
+{"pred": "79T2589", "raw": "79T2589", "format": "tunis", "ocr_conf": 0.9952582387039575, "low_conf": false, "frags": ["79", "تونىن", "2589"], "t_ocr": 0.43305159300143714, "img_id": "188.jpg"}
+{"pred": "738151N", "raw": "738151N", "format": "rs_nt", "ocr_conf": 0.08852065692211125, "low_conf": false, "frags": ["|!738151)"], "t_ocr": 0.529734878000454, "img_id": "189.jpg"}
+{"pred": "", "raw": "6944T43", "format": null, "ocr_conf": 0.4473550045182448, "low_conf": false, "frags": ["6944 توض 43"], "t_ocr": 0.30597693899835576, "img_id": "19.jpg"}
+{"pred": "5T55", "raw": "5T55", "format": "tunis", "ocr_conf": 0.033733957439653024, "low_conf": false, "frags": ["٥U٥٥ق!"], "t_ocr": 0.48524429100143607, "img_id": "190.jpg"}
+{"pred": "", "raw": "3458T94", "format": null, "ocr_conf": 0.7801159447913223, "low_conf": false, "frags": ["3458 تونىن 94"], "t_ocr": 0.3415951599999971, "img_id": "192.jpg"}
+{"pred": "13T59", "raw": "13T59", "format": "tunis", "ocr_conf": 0.12369276591543231, "low_conf": false, "frags": ["13", "N٥9"], "t_ocr": 0.26759810500152525, "img_id": "193.jpg"}
+{"pred": "", "raw": "1641T160", "format": null, "ocr_conf": 0.7554684202081065, "low_conf": false, "frags": ["1641 تونت 160"], "t_ocr": 0.3150393770010851, "img_id": "195.jpg"}
+{"pred": "", "raw": "0150T0677", "format": null, "ocr_conf": 0.11534812210534309, "low_conf": false, "frags": ["تونن ٠1٥0|", "0677:"], "t_ocr": 0.32245065800088923, "img_id": "196.jpg"}
+{"pred": "57T596", "raw": "57T596", "format": "tunis", "ocr_conf": 0.3193056598010458, "low_conf": false, "frags": ["٥7", "596"], "t_ocr": 0.2528382150012476, "img_id": "197.jpg"}
+{"pred": "153T0597", "raw": "153T0597", "format": "tunis", "ocr_conf": 0.3836601541853526, "low_conf": false, "frags": ["نن 153", "0597ت"], "t_ocr": 0.37960824800029513, "img_id": "198.jpg"}
+{"pred": "70T3293", "raw": "70T3293", "format": "tunis", "ocr_conf": 0.8787994980812073, "low_conf": false, "frags": ["70", "تونىن", "3293"], "t_ocr": 0.4763045340005192, "img_id": "199.jpg"}
+{"pred": "170T6123", "raw": "170T6123", "format": "tunis", "ocr_conf": 0.3596123158931732, "low_conf": false, "frags": ["170`", "تونىن", "6123"], "t_ocr": 0.5032714119988668, "img_id": "2.jpg"}
+{"pred": "6T550", "raw": "6T550", "format": "tunis", "ocr_conf": 0.016066719573415357, "low_conf": false, "frags": ["6l", "ا٥50وس"], "t_ocr": 0.626765623997926, "img_id": "20.jpg"}
+{"pred": "", "raw": "7229T179", "format": null, "ocr_conf": 0.691093168864506, "low_conf": false, "frags": ["7229 تونىن 179"], "t_ocr": 0.27279230400017696, "img_id": "200.jpg"}
+{"pred": "121T237", "raw": "121T237", "format": "tunis", "ocr_conf": 0.9039952654643117, "low_conf": false, "frags": ["نونن 121", "237"], "t_ocr": 0.334057133000897, "img_id": "201.jpg"}
+{"pred": "170T7645", "raw": "170T7645", "format": "tunis", "ocr_conf": 0.6730731129646301, "low_conf": false, "frags": ["170", "7645"], "t_ocr": 0.3364673070027493, "img_id": "202.jpg"}
+{"pred": "14T659", "raw": "14T659", "format": "tunis", "ocr_conf": 0.44552978969873985, "low_conf": false, "frags": ["ن[14", "تونىت", "659"], "t_ocr": 0.5345186839986127, "img_id": "203.jpg"}
+{"pred": "03679N", "raw": "03679N", "format": "rs_nt", "ocr_conf": 0.5536945055255689, "low_conf": false, "frags": ["[03679", "نن"], "t_ocr": 0.40892595799959963, "img_id": "204.jpg"}
+{"pred": "93T4591", "raw": "93T4591", "format": "tunis", "ocr_conf": 0.8675016418228154, "low_conf": false, "frags": ["93", "تونش", "4591"], "t_ocr": 0.5613756660022773, "img_id": "205.jpg"}
+{"pred": "181T1022", "raw": "181T1022", "format": "tunis", "ocr_conf": 0.6151587188975178, "low_conf": false, "frags": [".181", "توذس", "1022"], "t_ocr": 0.5020834770002693, "img_id": "206.jpg"}
+{"pred": "171T2664", "raw": "171T2664", "format": "tunis", "ocr_conf": 0.5112922555289261, "low_conf": false, "frags": [" تونىن 171", "2664"], "t_ocr": 0.38575495300028706, "img_id": "207.jpg"}
+{"pred": "", "raw": "3848T132", "format": null, "ocr_conf": 0.5970135223519092, "low_conf": false, "frags": ["3848 تونش 132"], "t_ocr": 0.7555724070007273, "img_id": "208.jpg"}
+{"pred": "173T6609", "raw": "173T6609", "format": "tunis", "ocr_conf": 0.8197610974311829, "low_conf": false, "frags": ["173", "تونىن", "6609"], "t_ocr": 0.45178328800102463, "img_id": "209.jpg"}
+{"pred": "", "raw": "3679T57", "format": null, "ocr_conf": 0.18985550924714018, "low_conf": false, "frags": ["3679ن٥7"], "t_ocr": 0.24023093299911125, "img_id": "21.jpg"}
+{"pred": "106T2131", "raw": "106T2131", "format": "tunis", "ocr_conf": 0.9994545578956604, "low_conf": false, "frags": ["106", "تونىن", "2131"], "t_ocr": 0.44166411199694267, "img_id": "210.jpg"}
+{"pred": "55T3", "raw": "55T3", "format": "tunis", "ocr_conf": 0.07334312796592712, "low_conf": false, "frags": ["آ٥٥[", "4آ3"], "t_ocr": 0.4177559969975846, "img_id": "211.jpg"}
+{"pred": "", "raw": "7083T188", "format": null, "ocr_conf": 0.5845444611089782, "low_conf": false, "frags": ["7083 تنن188"], "t_ocr": 0.30506292899735854, "img_id": "212.jpg"}
+{"pred": "135T4716", "raw": "135T4716", "format": "tunis", "ocr_conf": 0.9998272657394409, "low_conf": false, "frags": ["135", "تونىن", "4716"], "t_ocr": 0.4593755179994332, "img_id": "213.jpg"}
+{"pred": "168T6643", "raw": "168T6643", "format": "tunis", "ocr_conf": 0.639679580860355, "low_conf": false, "frags": ["168", "6643 تونن"], "t_ocr": 0.4200360799986811, "img_id": "214.jpg"}
+{"pred": "", "raw": "7304T114", "format": null, "ocr_conf": 0.2563319565606366, "low_conf": false, "frags": ["/7304 تونن 114:|"], "t_ocr": 0.35668439000073704, "img_id": "215.jpg"}
+{"pred": "155T543", "raw": "155T543", "format": "tunis", "ocr_conf": 0.30415780421981764, "low_conf": false, "frags": ["1٥٥", "من", "543"], "t_ocr": 0.42068575600205804, "img_id": "216.jpg"}
+{"pred": "", "raw": "4999T174", "format": null, "ocr_conf": 0.25449391844450575, "low_conf": false, "frags": ["4999تس174"], "t_ocr": 0.29949026799658895, "img_id": "217.jpg"}
+{"pred": "", "raw": "7083T188", "format": null, "ocr_conf": 0.3391182951842529, "low_conf": false, "frags": ["7083ونن188"], "t_ocr": 0.3331708749974496, "img_id": "218.jpg"}
+{"pred": "858N", "raw": "858N", "format": "rs_nt", "ocr_conf": 0.24728014606276988, "low_conf": false, "frags": ["858"], "t_ocr": 0.18849856599990744, "img_id": "219.jpg"}
+{"pred": "72T6300", "raw": "72T6300", "format": "tunis", "ocr_conf": 0.7760976023578181, "low_conf": false, "frags": ["72", "ذس", "6300"], "t_ocr": 0.5074849000011454, "img_id": "22.jpg"}
+{"pred": "", "raw": "6934T171", "format": null, "ocr_conf": 0.6788725419699579, "low_conf": false, "frags": ["6934 تون 171"], "t_ocr": 0.29823679300170625, "img_id": "220.jpg"}
+{"pred": "", "raw": "1383T166", "format": null, "ocr_conf": 0.3293537816678028, "low_conf": false, "frags": ["1383 قونن 166"], "t_ocr": 0.40235646500150324, "img_id": "221.jpg"}
+{"pred": "0T09", "raw": "0T09", "format": "tunis", "ocr_conf": 0.0657651247868573, "low_conf": false, "frags": ["0L", "تزنن", "[09"], "t_ocr": 0.47544025300157955, "img_id": "222.jpg"}
+{"pred": "122T7105", "raw": "122T7105", "format": "tunis", "ocr_conf": 0.33634663883753707, "low_conf": false, "frags": ["122", "7105 قونس"], "t_ocr": 0.5092232450006122, "img_id": "223.jpg"}
+{"pred": "118N", "raw": "118N", "format": "rs_nt", "ocr_conf": 0.35233819504554803, "low_conf": false, "frags": ["&غ118"], "t_ocr": 0.2196856390000903, "img_id": "224.jpg"}
+{"pred": "075T7645", "raw": "075T7645", "format": "tunis", "ocr_conf": 0.2609489384623914, "low_conf": false, "frags": ["07٥", "7645"], "t_ocr": 0.358116699000675, "img_id": "225.jpg"}
+{"pred": "", "raw": "5697T06", "format": null, "ocr_conf": 0.5013975516623274, "low_conf": false, "frags": ["/5697 تون 06"], "t_ocr": 0.2928719430019555, "img_id": "226.jpg"}
+{"pred": "182T2759", "raw": "182T2759", "format": "tunis", "ocr_conf": 0.9537340218428146, "low_conf": false, "frags": ["182", "2759 تونت"], "t_ocr": 0.4281824990030145, "img_id": "227.jpg"}
+{"pred": "", "raw": "6149T182", "format": null, "ocr_conf": 0.7740623185208, "low_conf": false, "frags": ["6149 تونن 182"], "t_ocr": 0.590083451999817, "img_id": "228.jpg"}
+{"pred": "149T7951", "raw": "149T7951", "format": "tunis", "ocr_conf": 0.9345710277557373, "low_conf": false, "frags": ["149", "لاس", "7951"], "t_ocr": 0.3696496830016258, "img_id": "23.jpg"}
+{"pred": "125T6088", "raw": "125T6088", "format": "tunis", "ocr_conf": 0.5193976719684811, "low_conf": false, "frags": ["قوفضس 125", "6088"], "t_ocr": 0.42687470199962263, "img_id": "230.jpg"}
+{"pred": "129T9087", "raw": "129T9087", "format": "tunis", "ocr_conf": 0.3644005052711685, "low_conf": false, "frags": ["129", "9087 تونىن"], "t_ocr": 0.3579553260024113, "img_id": "231.jpg"}
+{"pred": "177T4712", "raw": "177T4712", "format": "tunis", "ocr_conf": 0.9597755917095507, "low_conf": false, "frags": ["177", "4712 تونىت"], "t_ocr": 0.4313405190005142, "img_id": "232.jpg"}
+{"pred": "77T9507", "raw": "77T9507", "format": "tunis", "ocr_conf": 0.5035135746002197, "low_conf": false, "frags": ["77", "تونىن", "9507"], "t_ocr": 0.4358773800013296, "img_id": "233.jpg"}
+{"pred": "77T5", "raw": "77T5", "format": "tunis", "ocr_conf": 0.3199968600725356, "low_conf": false, "frags": ["77", "٥"], "t_ocr": 0.2782464749980136, "img_id": "234.jpg"}
+{"pred": "5T1884", "raw": "5T1884", "format": "tunis", "ocr_conf": 0.29057617344600045, "low_conf": false, "frags": ["٥،", "نزئن", "1884"], "t_ocr": 0.45092402700174716, "img_id": "235.jpg"}
+{"pred": "", "raw": "5906T135", "format": null, "ocr_conf": 0.30784382869803606, "low_conf": false, "frags": ["5906 تونن135"], "t_ocr": 0.30816050300200004, "img_id": "236.jpg"}
+{"pred": "57T2904", "raw": "57T2904", "format": "tunis", "ocr_conf": 0.8083714516420111, "low_conf": false, "frags": ["57", "تننا", "2904"], "t_ocr": 0.4035932250008045, "img_id": "237.jpg"}
+{"pred": "555T2765", "raw": "555T2765", "format": "tunis", "ocr_conf": 0.3218011686056091, "low_conf": false, "frags": ["٥٥٥", "تولنن", "2765|"], "t_ocr": 0.45461013300155173, "img_id": "238.jpg"}
+{"pred": "7T735", "raw": "7T735", "format": "tunis", "ocr_conf": 0.27536746445819976, "low_conf": false, "frags": ["٧", "/735"], "t_ocr": 0.29204071299682255, "img_id": "239.jpg"}
+{"pred": "9912N", "raw": "9912N", "format": "rs_nt", "ocr_conf": 0.6658249497413635, "low_conf": false, "frags": [" نبراا ", "9912"], "t_ocr": 0.28032063499995274, "img_id": "24.jpg"}
+{"pred": "82T701", "raw": "82T701", "format": "tunis", "ocr_conf": 0.7723634839057922, "low_conf": false, "frags": ["82", "زن", "701 "], "t_ocr": 0.5413425320002716, "img_id": "240.jpg"}
+{"pred": "37T3019", "raw": "37T3019", "format": "tunis", "ocr_conf": 0.22785049578837752, "low_conf": false, "frags": [":37", ":3019. توننن"], "t_ocr": 0.4343310089971055, "img_id": "241.jpg"}
+{"pred": "16T953", "raw": "16T953", "format": "tunis", "ocr_conf": 0.6812593109375583, "low_conf": false, "frags": ["16", "تونىن", "953"], "t_ocr": 0.4794313720012724, "img_id": "242.jpg"}
+{"pred": "77T286", "raw": "77T286", "format": "tunis", "ocr_conf": 0.9997717402994488, "low_conf": false, "frags": ["77", "تونى", "286"], "t_ocr": 0.4223245070024859, "img_id": "243.jpg"}
+{"pred": "01T9393", "raw": "01T9393", "format": "tunis", "ocr_conf": 0.43880853433137285, "low_conf": false, "frags": ["تونس 01", "9393"], "t_ocr": 0.34646375499869464, "img_id": "244.jpg"}
+{"pred": "139T8069", "raw": "139T8069", "format": "tunis", "ocr_conf": 0.48366808891296387, "low_conf": false, "frags": ["139", "تن", "8069"], "t_ocr": 0.4521378530007496, "img_id": "245.jpg"}
+{"pred": "169T5973", "raw": "169T5973", "format": "tunis", "ocr_conf": 0.2734997882053956, "low_conf": false, "frags": ["169", "5973"], "t_ocr": 0.2619981130010274, "img_id": "246.jpg"}
+{"pred": "169T7127", "raw": "169T7127", "format": "tunis", "ocr_conf": 0.9948704109155492, "low_conf": false, "frags": ["169", "تونن", "7127"], "t_ocr": 0.49883693599986145, "img_id": "247.jpg"}
+{"pred": "", "raw": "1866T151", "format": null, "ocr_conf": 0.30904898849087564, "low_conf": false, "frags": ["1866قن:151"], "t_ocr": 0.2818548169998394, "img_id": "25.jpg"}
+{"pred": "565T7119", "raw": "565T7119", "format": "tunis", "ocr_conf": 0.21382768233157345, "low_conf": false, "frags": ["٥65", "قنن", "7119"], "t_ocr": 0.5986323570032255, "img_id": "251.jpg"}
+{"pred": "185T141", "raw": "185T141", "format": "tunis", "ocr_conf": 0.6114698739292251, "low_conf": false, "frags": ["185 9 تونن 141"], "t_ocr": 0.29201543499948457, "img_id": "252.jpg"}
+{"pred": "61T1524", "raw": "61T1524", "format": "tunis", "ocr_conf": 0.6964282287454004, "low_conf": false, "frags": [".٦1", "1524 تونىن"], "t_ocr": 0.4283656549996522, "img_id": "254.jpg"}
+{"pred": "71T752", "raw": "71T752", "format": "tunis", "ocr_conf": 0.339876710219147, "low_conf": false, "frags": ["71", "تونن", "752"], "t_ocr": 0.420075819001795, "img_id": "255.jpg"}
+{"pred": "", "raw": "5370T96", "format": null, "ocr_conf": 0.6611742375748686, "low_conf": false, "frags": ["5370 تونىن 96"], "t_ocr": 0.3290582230001746, "img_id": "256.jpg"}
+{"pred": "5T56", "raw": "5T56", "format": "tunis", "ocr_conf": 0.05836242243100661, "low_conf": false, "frags": ["٥", "اتونن", "56U"], "t_ocr": 0.5621013759991911, "img_id": "257.jpg"}
+{"pred": "1T1007", "raw": "1T1007", "format": "tunis", "ocr_conf": 0.19154442238549535, "low_conf": false, "frags": ["1|", "1007"], "t_ocr": 0.26375512999948114, "img_id": "258.jpg"}
+{"pred": "119T1234", "raw": "119T1234", "format": "tunis", "ocr_conf": 0.9999560206252197, "low_conf": false, "frags": ["119", "تونس", "1234"], "t_ocr": 0.6315267650024907, "img_id": "259.jpg"}
+{"pred": "116T3", "raw": "116T3", "format": "tunis", "ocr_conf": 0.940713712701124, "low_conf": false, "frags": ["116", "87[3"], "t_ocr": 0.32614704399748007, "img_id": "26.jpg"}
+{"pred": "55T325", "raw": "55T325", "format": "tunis", "ocr_conf": 0.13350021839141846, "low_conf": false, "frags": ["٥5", "F32٥"], "t_ocr": 0.26909971599889104, "img_id": "260.jpg"}
+{"pred": "", "raw": "3849T330", "format": null, "ocr_conf": 0.12562035440021013, "low_conf": false, "frags": ["3849ون330{"], "t_ocr": 0.3148114270006772, "img_id": "261.jpg"}
+{"pred": "8T56", "raw": "8T56", "format": "tunis", "ocr_conf": 0.5750665989391959, "low_conf": false, "frags": ["8 6", "56/"], "t_ocr": 0.271386270000221, "img_id": "262.jpg"}
+{"pred": "", "raw": "1722738N", "format": null, "ocr_conf": 0.7179034288440791, "low_conf": false, "frags": ["1722738"], "t_ocr": 0.23822822199872462, "img_id": "263.jpg"}
+{"pred": "65T3330", "raw": "65T3330", "format": "tunis", "ocr_conf": 0.6595861911773682, "low_conf": false, "frags": ["65", "تونن", "3330"], "t_ocr": 0.3997291569976369, "img_id": "264.jpg"}
+{"pred": "5T63", "raw": "5T63", "format": "tunis", "ocr_conf": 0.056883469346923066, "low_conf": false, "frags": ["[5", "تونى", "63zB"], "t_ocr": 0.5752664479987288, "img_id": "265.jpg"}
+{"pred": "135T5906", "raw": "135T5906", "format": "tunis", "ocr_conf": 0.9386330842971802, "low_conf": false, "frags": ["135", "تونى", "5906"], "t_ocr": 0.4553132069995627, "img_id": "266.jpg"}
+{"pred": "", "raw": "9189T137", "format": null, "ocr_conf": 0.694324074135481, "low_conf": false, "frags": ["9189 تونس 137"], "t_ocr": 0.2632968770012667, "img_id": "267.jpg"}
+{"pred": "65T895", "raw": "65T895", "format": "tunis", "ocr_conf": 0.26602440486773477, "low_conf": false, "frags": ["تونن 65 1", "895"], "t_ocr": 0.42506475700065494, "img_id": "270.jpg"}
+{"pred": "", "raw": "0217T1", "format": null, "ocr_conf": 0.4932428571416514, "low_conf": false, "frags": ["0217 تونن 2ا1"], "t_ocr": 0.33246594599768287, "img_id": "273.jpg"}
+{"pred": "738151N", "raw": "738151N", "format": "rs_nt", "ocr_conf": 0.08731893462538494, "low_conf": false, "frags": ["'!738151"], "t_ocr": 0.47188545700191753, "img_id": "274.jpg"}
+{"pred": "0T6234", "raw": "0T6234", "format": "tunis", "ocr_conf": 0.07142360003881197, "low_conf": false, "frags": ["ا0", "6234"], "t_ocr": 0.48517585000081453, "img_id": "275.jpg"}
+{"pred": "", "raw": "2903T148", "format": null, "ocr_conf": 0.9079210155299695, "low_conf": false, "frags": ["2903 تونن 148"], "t_ocr": 0.28390041399688926, "img_id": "276.jpg"}
+{"pred": "", "raw": "148T12903", "format": null, "ocr_conf": 0.42383459210395813, "low_conf": false, "frags": ["148;", "12903"], "t_ocr": 0.32093465399884735, "img_id": "277.jpg"}
+{"pred": "", "raw": "6994T52", "format": null, "ocr_conf": 0.975016713142395, "low_conf": false, "frags": ["6994", "52", "توض"], "t_ocr": 0.5389497010000923, "img_id": "278.jpg"}
+{"pred": "", "raw": "37055T114", "format": null, "ocr_conf": 0.330807137216691, "low_conf": false, "frags": ["37055ن114"], "t_ocr": 0.27297633399939514, "img_id": "279.jpg"}
+{"pred": "71T6532", "raw": "71T6532", "format": "tunis", "ocr_conf": 0.9262484908103943, "low_conf": false, "frags": ["71", "تونىت", "6532"], "t_ocr": 0.4187365449979552, "img_id": "28.jpg"}
+{"pred": "151T171", "raw": "151T171", "format": "tunis", "ocr_conf": 0.39042092006726387, "low_conf": false, "frags": ["151? تن171"], "t_ocr": 0.36775232199943275, "img_id": "280.jpg"}
+{"pred": "175T6431", "raw": "175T6431", "format": "tunis", "ocr_conf": 0.9191664752957219, "low_conf": false, "frags": ["175", "تونبن", "6431"], "t_ocr": 0.4618777229989064, "img_id": "281.jpg"}
+{"pred": "171T5976", "raw": "171T5976", "format": "tunis", "ocr_conf": 0.9998657703399658, "low_conf": false, "frags": ["171", "تونىن", "5976"], "t_ocr": 0.40887216499686474, "img_id": "282.jpg"}
+{"pred": "188T8416", "raw": "188T8416", "format": "tunis", "ocr_conf": 0.9983798861503601, "low_conf": false, "frags": ["188", "لس", "8416"], "t_ocr": 0.453783786000713, "img_id": "283.jpg"}
+{"pred": "92T3839", "raw": "92T3839", "format": "tunis", "ocr_conf": 0.9528515735062248, "low_conf": false, "frags": ["92", "3839"], "t_ocr": 0.29267780800000764, "img_id": "285.jpg"}
+{"pred": "128T75", "raw": "128T75", "format": "tunis", "ocr_conf": 0.06327948030843172, "low_conf": false, "frags": ["128", "75"], "t_ocr": 0.3709882680013834, "img_id": "286.jpg"}
+{"pred": "85T67", "raw": "85T67", "format": "tunis", "ocr_conf": 0.27432179455055317, "low_conf": false, "frags": ["٨٥", "٦٧"], "t_ocr": 0.31139044700103113, "img_id": "287.jpg"}
+{"pred": "100T0677", "raw": "100T0677", "format": "tunis", "ocr_conf": 0.8700358950087604, "low_conf": false, "frags": ["100", "تونىن", "0677"], "t_ocr": 0.38020701099958387, "img_id": "288.jpg"}
+{"pred": "94T8974", "raw": "94T8974", "format": "tunis", "ocr_conf": 0.9305963023531126, "low_conf": false, "frags": ["94", "تونس", ",8974"], "t_ocr": 0.45528684400051134, "img_id": "289.jpg"}
+{"pred": "", "raw": "9365T141", "format": null, "ocr_conf": 0.5010076575819961, "low_conf": false, "frags": ["9365 تونن 141"], "t_ocr": 0.3460500619985396, "img_id": "29.jpg"}
+{"pred": "", "raw": "1383T166", "format": null, "ocr_conf": 0.7931992017214945, "low_conf": false, "frags": ["1383 تونىن 166"], "t_ocr": 0.3549246420006966, "img_id": "290.jpg"}
+{"pred": "161T761", "raw": "161T761", "format": "tunis", "ocr_conf": 0.7126332840494635, "low_conf": false, "frags": ["161", "تانن", "761"], "t_ocr": 0.4967648410020047, "img_id": "291.jpg"}
+{"pred": "", "raw": "6926T119", "format": null, "ocr_conf": 0.6587827038111727, "low_conf": false, "frags": ["6926 تونت 119"], "t_ocr": 0.3532554329976847, "img_id": "292.jpg"}
+{"pred": "191T1556", "raw": "191T1556", "format": "tunis", "ocr_conf": 0.3375828909197706, "low_conf": false, "frags": ["191", "1٥٥6 تونىن"], "t_ocr": 0.4124631090016919, "img_id": "294.jpg"}
+{"pred": "", "raw": "7304T114", "format": null, "ocr_conf": 0.5700848862018864, "low_conf": false, "frags": ["/7304 تنن114."], "t_ocr": 0.2963794009992853, "img_id": "295.jpg"}
+{"pred": "2N", "raw": "2N", "format": "rs_nt", "ocr_conf": 0.12454114338666589, "low_conf": false, "frags": ["2"], "t_ocr": 0.167467946997931, "img_id": "297.jpg"}
+{"pred": "15T9630", "raw": "15T9630", "format": "tunis", "ocr_conf": 0.5074424743652344, "low_conf": false, "frags": ["1٥", "9630"], "t_ocr": 0.3252642469997227, "img_id": "298.jpg"}
+{"pred": "1T3098", "raw": "1T3098", "format": "tunis", "ocr_conf": 0.2525299097119529, "low_conf": false, "frags": ["1", "ذذر", "3098"], "t_ocr": 0.6171873439998308, "img_id": "299.jpg"}
+{"pred": "103T163", "raw": "103T163", "format": "tunis", "ocr_conf": 0.736981440441877, "low_conf": false, "frags": ["103", "9ين", "163"], "t_ocr": 0.48551357699761866, "img_id": "3.jpg"}
+{"pred": "", "raw": "7602T106", "format": null, "ocr_conf": 0.32738586755213334, "low_conf": false, "frags": ["7602 . تونس 106"], "t_ocr": 0.3059566800002358, "img_id": "30.jpg"}
+{"pred": "7T19", "raw": "7T19", "format": "tunis", "ocr_conf": 0.6273586750030518, "low_conf": false, "frags": ["ا 7", "تونىن", "30.19"], "t_ocr": 0.4972060500003863, "img_id": "300.jpg"}
+{"pred": "", "raw": "4636T90", "format": null, "ocr_conf": 0.4974825635327296, "low_conf": false, "frags": ["4636 تونىن 90"], "t_ocr": 0.3328018530010013, "img_id": "301.jpg"}
+{"pred": "92T589", "raw": "92T589", "format": "tunis", "ocr_conf": 0.5028858184814453, "low_conf": false, "frags": ["92", "تونن", "589"], "t_ocr": 0.4708108880004147, "img_id": "303.jpg"}
+{"pred": "71T752", "raw": "71T752", "format": "tunis", "ocr_conf": 0.2375653392359565, "low_conf": false, "frags": ["71", "تونىن", "752"], "t_ocr": 0.4217173270008061, "img_id": "304.jpg"}
+{"pred": "106T2131", "raw": "106T2131", "format": "tunis", "ocr_conf": 0.9095382656140948, "low_conf": false, "frags": ["106", "تونىت", "2131"], "t_ocr": 0.5697598839979037, "img_id": "305.jpg"}
+{"pred": "", "raw": "7878T165", "format": null, "ocr_conf": 0.37798545396631683, "low_conf": false, "frags": ["7878تنن165["], "t_ocr": 0.23781289699763875, "img_id": "306.jpg"}
+{"pred": "", "raw": "6603T141", "format": null, "ocr_conf": 0.6779922753108487, "low_conf": false, "frags": ["6603 تون141"], "t_ocr": 0.3541610979991674, "img_id": "307.jpg"}
+{"pred": "133T9933", "raw": "133T9933", "format": "tunis", "ocr_conf": 0.680766224861145, "low_conf": false, "frags": ["|133", "تون", "9933"], "t_ocr": 0.4264956049992179, "img_id": "308.jpg"}
+{"pred": "172T2738", "raw": "172T2738", "format": "tunis", "ocr_conf": 0.31110408059925726, "low_conf": false, "frags": ["|172;2738"], "t_ocr": 0.23925310899721808, "img_id": "309.jpg"}
+{"pred": "4T2", "raw": "4T2", "format": "tunis", "ocr_conf": 0.05168201955299959, "low_conf": false, "frags": ["[4 ", "2"], "t_ocr": 0.41631526199853397, "img_id": "31.jpg"}
+{"pred": "171T8084", "raw": "171T8084", "format": "tunis", "ocr_conf": 0.9230879545211792, "low_conf": false, "frags": ["171", "8084"], "t_ocr": 0.25651937699876726, "img_id": "310.jpg"}
+{"pred": "114T9860", "raw": "114T9860", "format": "tunis", "ocr_conf": 0.9950153965882972, "low_conf": false, "frags": ["114", "تونىن", "9860"], "t_ocr": 0.4259485519978625, "img_id": "312.jpg"}
+{"pred": "", "raw": "1309T142", "format": null, "ocr_conf": 0.47547597544929543, "low_conf": false, "frags": ["1309 قون 142"], "t_ocr": 0.3719522719984525, "img_id": "313.jpg"}
+{"pred": "125T3437", "raw": "125T3437", "format": "tunis", "ocr_conf": 0.8670471308237991, "low_conf": false, "frags": ["125", "تونىن", "3437"], "t_ocr": 0.4332209599997441, "img_id": "314.jpg"}
+{"pred": "579T0", "raw": "579T0", "format": "tunis", "ocr_conf": 0.03464998488479659, "low_conf": false, "frags": ["!579ت;ضش0["], "t_ocr": 0.5570121860000654, "img_id": "315.jpg"}
+{"pred": "9T573", "raw": "9T573", "format": "tunis", "ocr_conf": 0.3875149205880895, "low_conf": false, "frags": ["ا 9", "تونىن", "573"], "t_ocr": 0.5251926210003148, "img_id": "316.jpg"}
+{"pred": "82T67", "raw": "82T67", "format": "tunis", "ocr_conf": 0.1910296597345567, "low_conf": false, "frags": ["|.82", "تون", "67G"], "t_ocr": 0.4283314749991405, "img_id": "317.jpg"}
+{"pred": "84T122", "raw": "84T122", "format": "tunis", "ocr_conf": 0.1907694890445416, "low_conf": false, "frags": ["84E7 تونن 122"], "t_ocr": 0.29727082699901075, "img_id": "318.jpg"}
+{"pred": "", "raw": "5590T7", "format": null, "ocr_conf": 0.1106699636120109, "low_conf": false, "frags": ["5590 تونن7 ن["], "t_ocr": 0.36051588600093964, "img_id": "319.jpg"}
+{"pred": "173T9", "raw": "173T9", "format": "tunis", "ocr_conf": 0.4151974618434906, "low_conf": false, "frags": ["173", "ذن", "66[9"], "t_ocr": 0.3840630519989645, "img_id": "32.jpg"}
+{"pred": "", "raw": "", "format": null, "ocr_conf": 0.0, "low_conf": false, "frags": [], "t_ocr": 0.78591401200174, "img_id": "320.jpg"}
+{"pred": "179T159", "raw": "179T159", "format": "tunis", "ocr_conf": 0.3785345328383994, "low_conf": false, "frags": ["179", "159"], "t_ocr": 0.2811760399999912, "img_id": "321.jpg"}
+{"pred": "163T3294", "raw": "163T3294", "format": "tunis", "ocr_conf": 0.7332376321884612, "low_conf": false, "frags": ["163", "3294 تونس"], "t_ocr": 0.7476545690005878, "img_id": "322.jpg"}
+{"pred": "562T91", "raw": "562T91", "format": "tunis", "ocr_conf": 0.4428223176441589, "low_conf": false, "frags": ["562/ تون 91"], "t_ocr": 0.32140900600279565, "img_id": "323.jpg"}
+{"pred": "", "raw": "5417T107", "format": null, "ocr_conf": 0.3794753143947016, "low_conf": false, "frags": ["541٧ تونن 107"], "t_ocr": 0.35985664799954975, "img_id": "324.jpg"}
+{"pred": "643T175", "raw": "643T175", "format": "tunis", "ocr_conf": 0.04759249324313013, "low_conf": false, "frags": ["آ643 تونن 175"], "t_ocr": 0.5165621029991598, "img_id": "325.jpg"}
+{"pred": "171T8084", "raw": "171T8084", "format": "tunis", "ocr_conf": 0.30840672099577504, "low_conf": false, "frags": [" تونىن 171", "8084"], "t_ocr": 0.3327298240001255, "img_id": "326.jpg"}
+{"pred": "138T2415", "raw": "138T2415", "format": "tunis", "ocr_conf": 0.4441045131660033, "low_conf": false, "frags": ["تونىن 138", "2415"], "t_ocr": 0.3481490600024699, "img_id": "328.jpg"}
+{"pred": "6T9920", "raw": "6T9920", "format": "tunis", "ocr_conf": 0.5100089696117449, "low_conf": false, "frags": ["6 2", "9920 تونز"], "t_ocr": 0.37491163500089897, "img_id": "329.jpg"}
+{"pred": "194T3593", "raw": "194T3593", "format": "tunis", "ocr_conf": 0.48930537700653076, "low_conf": false, "frags": ["تونن 194", "3593"], "t_ocr": 0.3274896559996705, "img_id": "330.jpg"}
+{"pred": "128T4425", "raw": "128T4425", "format": "tunis", "ocr_conf": 0.9389692544937134, "low_conf": false, "frags": ["128", "تونت", "4425"], "t_ocr": 0.4781557480018819, "img_id": "332.jpg"}
+{"pred": "94T8974", "raw": "94T8974", "format": "tunis", "ocr_conf": 0.9865445687673778, "low_conf": false, "frags": ["94", "لولس", ",8974"], "t_ocr": 0.4025737129995832, "img_id": "333.jpg"}
+{"pred": "156T311", "raw": "156T311", "format": "tunis", "ocr_conf": 0.8352052089775831, "low_conf": false, "frags": ["156", "تونىن", "311"], "t_ocr": 0.4464080239995383, "img_id": "334.jpg"}
+{"pred": "", "raw": "6025T148", "format": null, "ocr_conf": 0.3127327769141208, "low_conf": false, "frags": ["6025 تونف148"], "t_ocr": 0.24781119900217163, "img_id": "335.jpg"}
+{"pred": "", "raw": "3704T141", "format": null, "ocr_conf": 0.4715927338294447, "low_conf": false, "frags": ["3704 تونس 141"], "t_ocr": 0.3256411219990696, "img_id": "337.jpg"}
+{"pred": "162T2625", "raw": "162T2625", "format": "tunis", "ocr_conf": 0.7003021836280823, "low_conf": false, "frags": ["162", "تونىن", "2625"], "t_ocr": 0.4768768120011373, "img_id": "338.jpg"}
+{"pred": "112T643", "raw": "112T643", "format": "tunis", "ocr_conf": 0.1757122427225113, "low_conf": false, "frags": ["112", "س", "643["], "t_ocr": 0.39385919500273303, "img_id": "339.jpg"}
+{"pred": "182T2759", "raw": "182T2759", "format": "tunis", "ocr_conf": 0.8965548089141465, "low_conf": false, "frags": ["182", "تونىت", "2759"], "t_ocr": 0.518710436001129, "img_id": "34.jpg"}
+{"pred": "140T1714", "raw": "140T1714", "format": "tunis", "ocr_conf": 0.3170556088899487, "low_conf": false, "frags": ["140", "ترنس", "1714"], "t_ocr": 0.48905546099922503, "img_id": "340.jpg"}
+{"pred": "", "raw": "9065T14", "format": null, "ocr_conf": 0.5280150767489363, "low_conf": false, "frags": ["9065 تونس ا 14"], "t_ocr": 0.3351368169969646, "img_id": "341.jpg"}
+{"pred": "", "raw": "7035T77", "format": null, "ocr_conf": 0.35524536077399943, "low_conf": false, "frags": ["7035 تونن 77."], "t_ocr": 0.334079151001788, "img_id": "343.jpg"}
+{"pred": "", "raw": "", "format": null, "ocr_conf": 0.0, "low_conf": false, "frags": [], "t_ocr": 0.0670812290009053, "img_id": "344.jpg"}
+{"pred": "86T9785", "raw": "86T9785", "format": "tunis", "ocr_conf": 0.4713956411684372, "low_conf": false, "frags": ["86", "9785", "تونس"], "t_ocr": 0.4522887670027558, "img_id": "345.jpg"}
+{"pred": "114T239", "raw": "114T239", "format": "tunis", "ocr_conf": 0.8048754930496216, "low_conf": false, "frags": ["114", "تونى", "239"], "t_ocr": 0.4858107430009113, "img_id": "346.jpg"}
+{"pred": "132N", "raw": "132N", "format": "rs_nt", "ocr_conf": 0.09252376213671139, "low_conf": false, "frags": ["لاتكا تونن 132"], "t_ocr": 0.5784175989974756, "img_id": "347.jpg"}
+{"pred": "93T4591", "raw": "93T4591", "format": "tunis", "ocr_conf": 0.9266656637191772, "low_conf": false, "frags": ["93", "تونس", "4591"], "t_ocr": 0.49247204100174713, "img_id": "348.jpg"}
+{"pred": "903T148", "raw": "903T148", "format": "tunis", "ocr_conf": 0.6480187404957212, "low_conf": false, "frags": ["903 2 تونن 148"], "t_ocr": 0.30790112399699865, "img_id": "349.jpg"}
+{"pred": "152T4908", "raw": "152T4908", "format": "tunis", "ocr_conf": 0.12780781098315197, "low_conf": false, "frags": ["152;", "4908"], "t_ocr": 0.37421883400020306, "img_id": "35.jpg"}
+{"pred": "", "raw": "7487T140", "format": null, "ocr_conf": 0.17141015907697227, "low_conf": false, "frags": ["7487;نن140["], "t_ocr": 0.2712778860004619, "img_id": "350.jpg"}
+{"pred": "655T192", "raw": "655T192", "format": "tunis", "ocr_conf": 0.15824881016937895, "low_conf": false, "frags": ["٦٥٥", "192"], "t_ocr": 0.2931949120029458, "img_id": "351.jpg"}
+{"pred": "105T9699", "raw": "105T9699", "format": "tunis", "ocr_conf": 0.9999370249190666, "low_conf": false, "frags": ["105", "9699"], "t_ocr": 0.2809065310029837, "img_id": "352.jpg"}
+{"pred": "4T2333", "raw": "4T2333", "format": "tunis", "ocr_conf": 0.3567657152035544, "low_conf": false, "frags": ["4", ",2333"], "t_ocr": 0.29987895299927914, "img_id": "353.jpg"}
+{"pred": "", "raw": "2499T137", "format": null, "ocr_conf": 0.45550613336253337, "low_conf": false, "frags": ["2499 قونىن137"], "t_ocr": 0.3280587830013246, "img_id": "354.jpg"}
+{"pred": "11T6532", "raw": "11T6532", "format": "tunis", "ocr_conf": 0.5234610162152695, "low_conf": false, "frags": ["11", "تونن", "6532."], "t_ocr": 0.47738889700121945, "img_id": "355.jpg"}
+{"pred": "", "raw": "9747T117", "format": null, "ocr_conf": 0.358902744586589, "low_conf": false, "frags": ["9747;نن117"], "t_ocr": 0.29928799500339665, "img_id": "357.jpg"}
+{"pred": "", "raw": "6707T130", "format": null, "ocr_conf": 0.5037945841592388, "low_conf": false, "frags": ["6707 تونن 130["], "t_ocr": 0.36407019500256865, "img_id": "358.jpg"}
+{"pred": "", "raw": "7279T159", "format": null, "ocr_conf": 0.5970001336871458, "low_conf": false, "frags": ["7279 تونن159|"], "t_ocr": 0.39246774799903505, "img_id": "359.jpg"}
+{"pred": "179T159", "raw": "179T159", "format": "tunis", "ocr_conf": 0.14689779703417186, "low_conf": false, "frags": ["179", "159 توئر"], "t_ocr": 0.3523582349989738, "img_id": "36.jpg"}
+{"pred": "15T5973", "raw": "15T5973", "format": "tunis", "ocr_conf": 0.14525793719173546, "low_conf": false, "frags": ["اتنن 15", "/5973"], "t_ocr": 0.36326007200113963, "img_id": "360.jpg"}
+{"pred": "94T8974", "raw": "94T8974", "format": "tunis", "ocr_conf": 0.5641194244685377, "low_conf": false, "frags": ["94", "تونس", ",8974"], "t_ocr": 0.44531043599999975, "img_id": "362.jpg"}
+{"pred": "", "raw": "5380T112", "format": null, "ocr_conf": 0.4461639063293655, "low_conf": false, "frags": ["5380 توئن 112|"], "t_ocr": 0.2927273850000347, "img_id": "363.jpg"}
+{"pred": "96T373", "raw": "96T373", "format": "tunis", "ocr_conf": 0.3102571666240692, "low_conf": false, "frags": ["96", "تزنىن", "373&"], "t_ocr": 0.4644847900017339, "img_id": "364.jpg"}
+{"pred": "56T75", "raw": "56T75", "format": "tunis", "ocr_conf": 0.22192978661422055, "low_conf": false, "frags": ["I56", "تتر", "75"], "t_ocr": 0.43135264499869663, "img_id": "365.jpg"}
+{"pred": "155T5", "raw": "155T5", "format": "tunis", "ocr_conf": 0.46650548540469927, "low_conf": false, "frags": ["١٥٥", "٥"], "t_ocr": 0.2865483690002293, "img_id": "366.jpg"}
+{"pred": "194T5474", "raw": "194T5474", "format": "tunis", "ocr_conf": 0.48569422472740387, "low_conf": false, "frags": ["194", "5474 تنن"], "t_ocr": 0.35823422700195806, "img_id": "368.jpg"}
+{"pred": "", "raw": "2955T160", "format": null, "ocr_conf": 0.7422175726196062, "low_conf": false, "frags": ["2955:نن160"], "t_ocr": 0.4162629480015312, "img_id": "37.jpg"}
+{"pred": "99T1341", "raw": "99T1341", "format": "tunis", "ocr_conf": 0.7113835215568542, "low_conf": false, "frags": ["تون 99", "1341"], "t_ocr": 0.38456395200046245, "img_id": "370.jpg"}
+{"pred": "66T65", "raw": "66T65", "format": "tunis", "ocr_conf": 0.09741293365720775, "low_conf": false, "frags": ["&!66 تنن 65["], "t_ocr": 0.4133440499972494, "img_id": "371.jpg"}
+{"pred": "105T4", "raw": "105T4", "format": "tunis", "ocr_conf": 0.3212521656497735, "low_conf": false, "frags": ["105", "1ب4 تونىن"], "t_ocr": 0.357818006999878, "img_id": "373.jpg"}
+{"pred": "63T6751", "raw": "63T6751", "format": "tunis", "ocr_conf": 0.16111745034304906, "low_conf": false, "frags": ["دن 63", "6751"], "t_ocr": 0.37263469000026817, "img_id": "374.jpg"}
+{"pred": "", "raw": "38917T120", "format": null, "ocr_conf": 0.11693778079225643, "low_conf": false, "frags": ["38917نن120/"], "t_ocr": 0.273279470999114, "img_id": "378.jpg"}
+{"pred": "", "raw": "", "format": null, "ocr_conf": 0.0, "low_conf": false, "frags": ["رل", "اا"], "t_ocr": 0.7130857449992618, "img_id": "379.jpg"}
+{"pred": "", "raw": "4577T137", "format": null, "ocr_conf": 0.0361570984403252, "low_conf": false, "frags": ["4577&وض137|"], "t_ocr": 0.49139216399998986, "img_id": "38.jpg"}
+{"pred": "", "raw": "35043T72", "format": null, "ocr_conf": 0.31037400273775495, "low_conf": false, "frags": ["35043س72"], "t_ocr": 0.3282441830015159, "img_id": "380.jpg"}
+{"pred": "11T239", "raw": "11T239", "format": "tunis", "ocr_conf": 0.500897887109219, "low_conf": false, "frags": ["ما 11", "تونىت", "239"], "t_ocr": 0.48766289700142806, "img_id": "381.jpg"}
+{"pred": "95T13", "raw": "95T13", "format": "tunis", "ocr_conf": 0.3177732879087031, "low_conf": false, "frags": ["95[ تونن 13"], "t_ocr": 0.2448692710022442, "img_id": "382.jpg"}
+{"pred": "195T668", "raw": "195T668", "format": "tunis", "ocr_conf": 0.9875185853556173, "low_conf": false, "frags": ["195", "تونىت", "668"], "t_ocr": 0.4744635660026688, "img_id": "386.jpg"}
+{"pred": "101T396", "raw": "101T396", "format": "tunis", "ocr_conf": 0.2197084607491857, "low_conf": false, "frags": ["101", "تزن", "396"], "t_ocr": 0.4187533210024412, "img_id": "387.jpg"}
+{"pred": "6N", "raw": "6N", "format": "rs_nt", "ocr_conf": 0.17737144312453976, "low_conf": false, "frags": ["ل", "٦ح"], "t_ocr": 0.37179673699938576, "img_id": "388.jpg"}
+{"pred": "106T1334", "raw": "106T1334", "format": "tunis", "ocr_conf": 0.8875516653060913, "low_conf": false, "frags": ["ن106", "1334"], "t_ocr": 0.2719484070003091, "img_id": "389.jpg"}
+{"pred": "", "raw": "6916T556", "format": null, "ocr_conf": 0.30223769877419815, "low_conf": false, "frags": ["6916 تنن ٥56"], "t_ocr": 0.25120319699999527, "img_id": "39.jpg"}
+{"pred": "137T8159", "raw": "137T8159", "format": "tunis", "ocr_conf": 0.5249051451683044, "low_conf": false, "frags": [".137", "تونس", "8159"], "t_ocr": 0.44233580700165476, "img_id": "390.jpg"}
+{"pred": "", "raw": "7941T117", "format": null, "ocr_conf": 0.3043410997303212, "low_conf": false, "frags": ["7941 تونن 117"], "t_ocr": 0.29556627700003446, "img_id": "391.jpg"}
+{"pred": "", "raw": "3169T87", "format": null, "ocr_conf": 0.11911348191296146, "low_conf": false, "frags": ["3169تو:&87"], "t_ocr": 0.31800150600247434, "img_id": "392.jpg"}
+{"pred": "195T668", "raw": "195T668", "format": "tunis", "ocr_conf": 0.9632317202401891, "low_conf": false, "frags": ["195", "تونىت", "668"], "t_ocr": 0.4755309039974236, "img_id": "393.jpg"}
+{"pred": "160T8806", "raw": "160T8806", "format": "tunis", "ocr_conf": 0.997228547720226, "low_conf": false, "frags": ["160", "تذ", "8806"], "t_ocr": 0.4243654609999794, "img_id": "394.jpg"}
+{"pred": "", "raw": "8840T189", "format": null, "ocr_conf": 0.4810832571512313, "low_conf": false, "frags": ["8840 تون 189"], "t_ocr": 0.3268621509996592, "img_id": "395.jpg"}
+{"pred": "59T8", "raw": "59T8", "format": "tunis", "ocr_conf": 0.08348012797654963, "low_conf": false, "frags": ["59ا8نتقلا"], "t_ocr": 0.4190823380013171, "img_id": "396.jpg"}
+{"pred": "5T151", "raw": "5T151", "format": "tunis", "ocr_conf": 0.016747105877801483, "low_conf": false, "frags": ["٥", "151"], "t_ocr": 0.35875279899846646, "img_id": "398.jpg"}
+{"pred": "151T0095", "raw": "151T0095", "format": "tunis", "ocr_conf": 0.9992868640857371, "low_conf": false, "frags": ["151", "تونن", "0095"], "t_ocr": 0.4664342320029391, "img_id": "399.jpg"}
+{"pred": "62T1040", "raw": "62T1040", "format": "tunis", "ocr_conf": 0.5531027317047119, "low_conf": false, "frags": ["62", "تونىن", "1040"], "t_ocr": 0.4274197929989896, "img_id": "4.jpg"}
+{"pred": "", "raw": "5039T120", "format": null, "ocr_conf": 0.7913900737107161, "low_conf": false, "frags": ["5039 تونىن 120"], "t_ocr": 0.3322995400012587, "img_id": "40.jpg"}
+{"pred": "29T230", "raw": "29T230", "format": "tunis", "ocr_conf": 0.435706329771237, "low_conf": false, "frags": ["|29", "توس", "230"], "t_ocr": 0.4468098409997765, "img_id": "400.jpg"}
+{"pred": "119T5419", "raw": "119T5419", "format": "tunis", "ocr_conf": 0.8655382394790649, "low_conf": false, "frags": ["119", "5419"], "t_ocr": 0.281197890999465, "img_id": "402.jpg"}
+{"pred": "69T6075", "raw": "69T6075", "format": "tunis", "ocr_conf": 0.965976893901825, "low_conf": false, "frags": ["69", "ن", "6075"], "t_ocr": 0.5821192529983819, "img_id": "403.jpg"}
+{"pred": "4T4724", "raw": "4T4724", "format": "tunis", "ocr_conf": 0.26323393682336654, "low_conf": false, "frags": ["قوض با4ناا", "4724"], "t_ocr": 0.42826265300027444, "img_id": "404.jpg"}
+{"pred": "114T239", "raw": "114T239", "format": "tunis", "ocr_conf": 0.977877645715962, "low_conf": false, "frags": ["114", "تونىت", "239"], "t_ocr": 0.5729935780000233, "img_id": "405.jpg"}
+{"pred": "50T5536", "raw": "50T5536", "format": "tunis", "ocr_conf": 0.11693746388153434, "low_conf": false, "frags": ["{50", "5536"], "t_ocr": 0.2703129360015737, "img_id": "406.jpg"}
+{"pred": "75T6306", "raw": "75T6306", "format": "tunis", "ocr_conf": 0.26563131604511886, "low_conf": false, "frags": ["7٥", "تونىن", "6306"], "t_ocr": 0.406780745001015, "img_id": "407.jpg"}
+{"pred": "137T5115", "raw": "137T5115", "format": "tunis", "ocr_conf": 0.9990367802592302, "low_conf": false, "frags": ["137", "ونن", "5115"], "t_ocr": 0.36481538000225555, "img_id": "408.jpg"}
+{"pred": "19T735", "raw": "19T735", "format": "tunis", "ocr_conf": 0.9999524586858817, "low_conf": false, "frags": ["19", "4", "تونىن", "735"], "t_ocr": 0.5254444920028618, "img_id": "409.jpg"}
+{"pred": "62T1169", "raw": "62T1169", "format": "tunis", "ocr_conf": 0.919204525402985, "low_conf": false, "frags": ["62", "1169 تونن"], "t_ocr": 0.3881146399980935, "img_id": "41.jpg"}
+{"pred": "85T0265", "raw": "85T0265", "format": "tunis", "ocr_conf": 0.7217796444892883, "low_conf": false, "frags": ["[85", "0265 تونس"], "t_ocr": 0.38531849500213866, "img_id": "410.jpg"}
+{"pred": "1T183", "raw": "1T183", "format": "tunis", "ocr_conf": 0.26985050834894614, "low_conf": false, "frags": ["1ن820 توضن 183|"], "t_ocr": 0.27800549899984617, "img_id": "411.jpg"}
+{"pred": "88T7497", "raw": "88T7497", "format": "tunis", "ocr_conf": 0.4970089177145827, "low_conf": false, "frags": ["88", "7497 توض"], "t_ocr": 0.3760304659990652, "img_id": "412.jpg"}
+{"pred": "", "raw": "9566T163", "format": null, "ocr_conf": 0.633964737583907, "low_conf": false, "frags": ["9566 تونن 163"], "t_ocr": 0.34325837999858777, "img_id": "413.jpg"}
+{"pred": "0T33", "raw": "0T33", "format": "tunis", "ocr_conf": 0.30887764547486835, "low_conf": false, "frags": ["٠|5", "ئىن", "9!33"], "t_ocr": 0.3800885370001197, "img_id": "414.jpg"}
+{"pred": "65T6646", "raw": "65T6646", "format": "tunis", "ocr_conf": 0.4939770342947796, "low_conf": false, "frags": ["|65", "نوىى", "6646"], "t_ocr": 0.4229804949973186, "img_id": "415.jpg"}
+{"pred": "65T0051", "raw": "65T0051", "format": "tunis", "ocr_conf": 0.05180698940186455, "low_conf": false, "frags": ["٦٥", "تذن", "0051"], "t_ocr": 0.6014372339996044, "img_id": "416.jpg"}
+{"pred": "131T954", "raw": "131T954", "format": "tunis", "ocr_conf": 0.47996952523948083, "low_conf": false, "frags": ["131", "954 تونىن"], "t_ocr": 0.4030241889995523, "img_id": "418.jpg"}
+{"pred": "", "raw": "1077T170", "format": null, "ocr_conf": 0.5183867906488498, "low_conf": false, "frags": ["1077 تونىن 170"], "t_ocr": 0.34503032000066014, "img_id": "419.jpg"}
+{"pred": "179T191", "raw": "179T191", "format": "tunis", "ocr_conf": 0.7219528638031434, "low_conf": false, "frags": ["179 تونن 191"], "t_ocr": 0.3771453439985635, "img_id": "42.jpg"}
+{"pred": "5N", "raw": "5N", "format": "rs_nt", "ocr_conf": 0.9980068611459956, "low_conf": false, "frags": ["[", "٥"], "t_ocr": 0.26416749599957257, "img_id": "421.jpg"}
+{"pred": "2T9", "raw": "2T9", "format": "tunis", "ocr_conf": 0.505201920721771, "low_conf": false, "frags": ["[2", "65&9"], "t_ocr": 0.3022342190015479, "img_id": "423.jpg"}
+{"pred": "77T286", "raw": "77T286", "format": "tunis", "ocr_conf": 0.9678600430488586, "low_conf": false, "frags": ["77", "تونىت", "286"], "t_ocr": 0.4478031740000006, "img_id": "424.jpg"}
+{"pred": "65T6646", "raw": "65T6646", "format": "tunis", "ocr_conf": 0.9966385960578918, "low_conf": false, "frags": ["65", "نوىى", "6646"], "t_ocr": 0.4268123130023014, "img_id": "425.jpg"}
+{"pred": "94T8974", "raw": "94T8974", "format": "tunis", "ocr_conf": 0.9765927043855029, "low_conf": false, "frags": ["94", "نونس", ",8974"], "t_ocr": 0.41992599299919675, "img_id": "426.jpg"}
+{"pred": "", "raw": "5713215N", "format": null, "ocr_conf": 0.024814837020211332, "low_conf": false, "frags": ["٥713215[/"], "t_ocr": 0.4859351010018145, "img_id": "427.jpg"}
+{"pred": "1T059", "raw": "1T059", "format": "tunis", "ocr_conf": 0.0892999562448984, "low_conf": false, "frags": ["١", "0٥9"], "t_ocr": 0.38406267399841454, "img_id": "428.jpg"}
+{"pred": "", "raw": "6404T84", "format": null, "ocr_conf": 0.6794851716102628, "low_conf": false, "frags": ["6404 قونس 84"], "t_ocr": 0.270311958000093, "img_id": "429.jpg"}
+{"pred": "", "raw": "1510T71", "format": null, "ocr_conf": 0.39556017870439647, "low_conf": false, "frags": ["1٥10 تونىن 71"], "t_ocr": 0.24679559500145842, "img_id": "43.jpg"}
+{"pred": "6N", "raw": "6N", "format": "rs_nt", "ocr_conf": 0.019590774551033974, "low_conf": false, "frags": ["آفقآ", "قحل٦"], "t_ocr": 0.3889880969982187, "img_id": "430.jpg"}
+{"pred": "", "raw": "4041T160", "format": null, "ocr_conf": 0.5583168715411597, "low_conf": false, "frags": ["4041 تونىن 160"], "t_ocr": 0.26971052500084625, "img_id": "431.jpg"}
+{"pred": "102T0554", "raw": "102T0554", "format": "tunis", "ocr_conf": 0.5057550072669983, "low_conf": false, "frags": [".102", "تونىن", "0554"], "t_ocr": 0.4318936259987822, "img_id": "432.jpg"}
+{"pred": "87T9294", "raw": "87T9294", "format": "tunis", "ocr_conf": 0.7307249858893952, "low_conf": false, "frags": ["87", "9294"], "t_ocr": 0.4867350989989063, "img_id": "433.jpg"}
+{"pred": "37T350", "raw": "37T350", "format": "tunis", "ocr_conf": 0.4883119418255401, "low_conf": false, "frags": ["37", "تونس", "1آ350"], "t_ocr": 0.4114175169997907, "img_id": "435.jpg"}
+{"pred": "149T3469", "raw": "149T3469", "format": "tunis", "ocr_conf": 0.729426920413971, "low_conf": false, "frags": ["149", "3469 تونىن"], "t_ocr": 0.35796076800033916, "img_id": "436.jpg"}
+{"pred": "152T938", "raw": "152T938", "format": "tunis", "ocr_conf": 0.6889211632430989, "low_conf": false, "frags": ["152", "تونس", "938"], "t_ocr": 0.4213242160003574, "img_id": "438.jpg"}
+{"pred": "139T2785", "raw": "139T2785", "format": "tunis", "ocr_conf": 0.8970299959182739, "low_conf": false, "frags": ["139", "تونىن", "2785"], "t_ocr": 0.5018229090019304, "img_id": "44.jpg"}
+{"pred": "", "raw": "", "format": null, "ocr_conf": 0.0, "low_conf": false, "frags": ["["], "t_ocr": 0.39373954300026526, "img_id": "441.jpg"}
+{"pred": "170T9010", "raw": "170T9010", "format": "tunis", "ocr_conf": 0.9536933538869924, "low_conf": false, "frags": ["170", "تونىن", "9010"], "t_ocr": 0.47173822399781784, "img_id": "442.jpg"}
+{"pred": "11T39", "raw": "11T39", "format": "tunis", "ocr_conf": 0.4823197301359653, "low_conf": false, "frags": ["11", "تونىن", "[39"], "t_ocr": 0.5565901839981962, "img_id": "444.jpg"}
+{"pred": "7T808", "raw": "7T808", "format": "tunis", "ocr_conf": 0.022925057233775616, "low_conf": false, "frags": ["٧،", "808"], "t_ocr": 0.3477377150011307, "img_id": "445.jpg"}
+{"pred": "5T8503", "raw": "5T8503", "format": "tunis", "ocr_conf": 0.25453460216522217, "low_conf": false, "frags": ["ون5[", "8503"], "t_ocr": 0.28716426599930855, "img_id": "446.jpg"}
+{"pred": "139T1856", "raw": "139T1856", "format": "tunis", "ocr_conf": 0.9948948621749878, "low_conf": false, "frags": ["139", "1856"], "t_ocr": 0.2626302870012296, "img_id": "447.jpg"}
+{"pred": "115T7637", "raw": "115T7637", "format": "tunis", "ocr_conf": 0.8423056189582803, "low_conf": false, "frags": ["115", "7637 تونىن"], "t_ocr": 0.4209649780023028, "img_id": "448.jpg"}
+{"pred": "122T2171", "raw": "122T2171", "format": "tunis", "ocr_conf": 0.9994763938478466, "low_conf": false, "frags": ["122", "تونى", "2171"], "t_ocr": 0.44955114100230276, "img_id": "449.jpg"}
+{"pred": "7T72", "raw": "7T72", "format": "tunis", "ocr_conf": 0.10382042571498573, "low_conf": false, "frags": ["7 تون 72"], "t_ocr": 0.2812186800001655, "img_id": "45.jpg"}
+{"pred": "103679N", "raw": "103679N", "format": "rs_nt", "ocr_conf": 0.5122718246487469, "low_conf": false, "frags": [":103679", "نن"], "t_ocr": 0.3466948500026774, "img_id": "450.jpg"}
+{"pred": "015T083", "raw": "015T083", "format": "tunis", "ocr_conf": 0.2987103916316594, "low_conf": false, "frags": ["٠1٥", "083 تونى"], "t_ocr": 0.36390453499916475, "img_id": "452.jpg"}
+{"pred": "163T9566", "raw": "163T9566", "format": "tunis", "ocr_conf": 0.9690579771995544, "low_conf": false, "frags": [".163", "تونىن", "9566"], "t_ocr": 0.4505465180009196, "img_id": "453.jpg"}
+{"pred": "110T456", "raw": "110T456", "format": "tunis", "ocr_conf": 0.3021423160834568, "low_conf": false, "frags": ["110", "456? فوذو"], "t_ocr": 0.5116043179987173, "img_id": "454.jpg"}
+{"pred": "158T412", "raw": "158T412", "format": "tunis", "ocr_conf": 0.4445209459216698, "low_conf": false, "frags": ["ون 158", "412"], "t_ocr": 0.2942748659988865, "img_id": "455.jpg"}
+{"pred": "", "raw": "8959T153", "format": null, "ocr_conf": 0.8432875234697337, "low_conf": false, "frags": ["8959 توسن 153"], "t_ocr": 0.29061075400022673, "img_id": "456.jpg"}
+{"pred": "", "raw": "8917T1200", "format": null, "ocr_conf": 0.11447244517675552, "low_conf": false, "frags": ["8917;ن1200["], "t_ocr": 0.2576269660021353, "img_id": "457.jpg"}
+{"pred": "109T658", "raw": "109T658", "format": "tunis", "ocr_conf": 0.834376017226055, "low_conf": false, "frags": ["109", "658"], "t_ocr": 0.2627987599989865, "img_id": "46.jpg"}
+{"pred": "191T9338", "raw": "191T9338", "format": "tunis", "ocr_conf": 0.8156889273037945, "low_conf": false, "frags": ["191", "9338 تونىن"], "t_ocr": 0.36781488199994783, "img_id": "460.jpg"}
+{"pred": "0T5", "raw": "0T5", "format": "tunis", "ocr_conf": 0.06771540546709787, "low_conf": false, "frags": ["0", "٧", "٥؟"], "t_ocr": 0.5528584320018126, "img_id": "461.jpg"}
+{"pred": "12T5390", "raw": "12T5390", "format": "tunis", "ocr_conf": 0.3889740176711098, "low_conf": false, "frags": ["١٢", "5390"], "t_ocr": 0.312170672998036, "img_id": "462.jpg"}
+{"pred": "93T5599", "raw": "93T5599", "format": "tunis", "ocr_conf": 0.9948172308280019, "low_conf": false, "frags": ["93", "تونىن", "5599"], "t_ocr": 0.4022175950012752, "img_id": "463.jpg"}
+{"pred": "5T3", "raw": "5T3", "format": "tunis", "ocr_conf": 0.04898166312586746, "low_conf": false, "frags": ["٥", "تونىن", "؟3"], "t_ocr": 0.5233403310012363, "img_id": "464.jpg"}
+{"pred": "6N", "raw": "6N", "format": "rs_nt", "ocr_conf": 0.03479339521607267, "low_conf": false, "frags": ["الاتا٦ ن لر"], "t_ocr": 0.36714295300043887, "img_id": "465.jpg"}
+{"pred": "5T7", "raw": "5T7", "format": "tunis", "ocr_conf": 0.14094193478383607, "low_conf": false, "frags": ["٥", "T7B"], "t_ocr": 0.2770563529993524, "img_id": "466.jpg"}
+{"pred": "110T6829", "raw": "110T6829", "format": "tunis", "ocr_conf": 0.5970794651488637, "low_conf": false, "frags": ["تونىن 110", "6829"], "t_ocr": 0.4392878409998957, "img_id": "468.jpg"}
+{"pred": "185T834", "raw": "185T834", "format": "tunis", "ocr_conf": 0.9326774477958679, "low_conf": false, "frags": ["185", "تونس", "834"], "t_ocr": 0.42131180000069435, "img_id": "469.jpg"}
+{"pred": "", "raw": "2955T160", "format": null, "ocr_conf": 0.6453250704263699, "low_conf": false, "frags": ["2955 تونن 160"], "t_ocr": 0.411087045999011, "img_id": "47.jpg"}
+{"pred": "", "raw": "", "format": null, "ocr_conf": 0.0, "low_conf": false, "frags": [], "t_ocr": 0.07650200400166796, "img_id": "470.jpg"}
+{"pred": "104T9416", "raw": "104T9416", "format": "tunis", "ocr_conf": 0.6798701979084808, "low_conf": false, "frags": ["104", "توشن", "9416"], "t_ocr": 0.48680923400024767, "img_id": "471.jpg"}
+{"pred": "", "raw": "9979T162", "format": null, "ocr_conf": 0.8682607511365473, "low_conf": false, "frags": ["9979 تون 162"], "t_ocr": 0.3994764250019216, "img_id": "472.jpg"}
+{"pred": "", "raw": "7795T95", "format": null, "ocr_conf": 0.20424525281032865, "low_conf": false, "frags": ["7795;ش95"], "t_ocr": 0.23997400399821345, "img_id": "473.jpg"}
+{"pred": "6T2", "raw": "6T2", "format": "tunis", "ocr_conf": 0.2717237561049082, "low_conf": false, "frags": ["٦", "اس", "86|2"], "t_ocr": 0.4029837640009646, "img_id": "474.jpg"}
+{"pred": "155T409", "raw": "155T409", "format": "tunis", "ocr_conf": 0.11267010569769555, "low_conf": false, "frags": ["1٥٥", "قونس", "409"], "t_ocr": 0.5300414149969583, "img_id": "475.jpg"}
+{"pred": "", "raw": "1483T12903", "format": null, "ocr_conf": 0.03712702542543411, "low_conf": false, "frags": ["1483", "12903"], "t_ocr": 0.3973248450020037, "img_id": "476.jpg"}
+{"pred": "", "raw": "65383230N", "format": null, "ocr_conf": 0.0520944673213421, "low_conf": false, "frags": ["65383230"], "t_ocr": 0.47204277100172476, "img_id": "478.jpg"}
+{"pred": "117T2655", "raw": "117T2655", "format": "tunis", "ocr_conf": 0.13599814474582672, "low_conf": false, "frags": ["رنن 117", "26٥٥"], "t_ocr": 0.3330248380007106, "img_id": "479.jpg"}
+{"pred": "57T1938", "raw": "57T1938", "format": "tunis", "ocr_conf": 0.03800782868473569, "low_conf": false, "frags": ["57", "1938"], "t_ocr": 0.34785064599782345, "img_id": "48.jpg"}
+{"pred": "", "raw": "8788T1", "format": null, "ocr_conf": 0.31801032759282416, "low_conf": false, "frags": ["8788 قونن 4آ1"], "t_ocr": 0.33170736800093437, "img_id": "480.jpg"}
+{"pred": "597T153", "raw": "597T153", "format": "tunis", "ocr_conf": 0.028647556056139514, "low_conf": false, "frags": ["r597ن1٥3"], "t_ocr": 0.5005747040013375, "img_id": "482.jpg"}
+{"pred": "163T8312", "raw": "163T8312", "format": "tunis", "ocr_conf": 0.9701446260828629, "low_conf": false, "frags": ["163", "نم", "8312"], "t_ocr": 0.5122954629987362, "img_id": "484.jpg"}
+{"pred": "157T6832", "raw": "157T6832", "format": "tunis", "ocr_conf": 0.9410935081698228, "low_conf": false, "frags": ["157", "6832 تون"], "t_ocr": 0.4910526960011339, "img_id": "487.jpg"}
+{"pred": "904T169", "raw": "904T169", "format": "tunis", "ocr_conf": 0.3347649959292899, "low_conf": false, "frags": ["/904 تونن 169"], "t_ocr": 0.26722692000112147, "img_id": "488.jpg"}
+{"pred": "105T392", "raw": "105T392", "format": "tunis", "ocr_conf": 0.8840959054491375, "low_conf": false, "frags": [".105", "تزذر", "392"], "t_ocr": 0.35149522999927285, "img_id": "489.jpg"}
+{"pred": "", "raw": "8521T89", "format": null, "ocr_conf": 0.5810663312931342, "low_conf": false, "frags": ["8521 تونن 89"], "t_ocr": 0.3172792170007597, "img_id": "49.jpg"}
+{"pred": "131T116", "raw": "131T116", "format": "tunis", "ocr_conf": 0.996631614378328, "low_conf": false, "frags": ["131", "تونن", "116"], "t_ocr": 0.5069094789978408, "img_id": "491.jpg"}
+{"pred": "", "raw": "6610T88", "format": null, "ocr_conf": 0.5595015238876658, "low_conf": false, "frags": ["6610 تونس 88"], "t_ocr": 0.32587616100136074, "img_id": "492.jpg"}
+{"pred": "99T3", "raw": "99T3", "format": "tunis", "ocr_conf": 0.6328095197677612, "low_conf": false, "frags": ["99", "تون", "34[3"], "t_ocr": 0.39915975099938805, "img_id": "493.jpg"}
+{"pred": "116T3054", "raw": "116T3054", "format": "tunis", "ocr_conf": 0.7435141801834106, "low_conf": false, "frags": ["116", "تونىن", "3054"], "t_ocr": 0.8399505759989552, "img_id": "494.jpg"}
+{"pred": "1121N", "raw": "1121N", "format": "rs_nt", "ocr_conf": 0.10383473336696625, "low_conf": false, "frags": ["تنن الل", "1121"], "t_ocr": 0.4166600619973906, "img_id": "495.jpg"}
+{"pred": "147T472", "raw": "147T472", "format": "tunis", "ocr_conf": 0.23881374374900474, "low_conf": false, "frags": ["147", "472 تونن"], "t_ocr": 0.3326377510020393, "img_id": "496.jpg"}
+{"pred": "167T2142", "raw": "167T2142", "format": "tunis", "ocr_conf": 0.9141902923583984, "low_conf": false, "frags": ["167", "2142"], "t_ocr": 0.31144484900141833, "img_id": "497.jpg"}
+{"pred": "108T932", "raw": "108T932", "format": "tunis", "ocr_conf": 0.5507909655570984, "low_conf": false, "frags": ["108", "(932"], "t_ocr": 0.30889020600079675, "img_id": "498.jpg"}
+{"pred": "", "raw": "3849T133", "format": null, "ocr_conf": 0.7998224315492627, "low_conf": false, "frags": ["|3849 تون 133"], "t_ocr": 0.2957740210003976, "img_id": "499.jpg"}
+{"pred": "", "raw": "1714T14", "format": null, "ocr_conf": 0.4463521193109829, "low_conf": false, "frags": ["1714 تدنس نا 14"], "t_ocr": 0.31610939799793414, "img_id": "5.jpg"}
+{"pred": "15T8", "raw": "15T8", "format": "tunis", "ocr_conf": 0.5459410548210144, "low_conf": false, "frags": ["15", "49!8"], "t_ocr": 0.2677791679998336, "img_id": "50.jpg"}
+{"pred": "195T668", "raw": "195T668", "format": "tunis", "ocr_conf": 0.14927328491588626, "low_conf": false, "frags": ["195", "تونىن", "668"], "t_ocr": 0.46845347699854756, "img_id": "500.jpg"}
+{"pred": "112N", "raw": "112N", "format": "rs_nt", "ocr_conf": 0.45220616459846497, "low_conf": false, "frags": ["تسن الل", "آ112"], "t_ocr": 0.27762333899954683, "img_id": "501.jpg"}
+{"pred": "95T4837", "raw": "95T4837", "format": "tunis", "ocr_conf": 0.6187084134609412, "low_conf": false, "frags": ["95", "4837 قون"], "t_ocr": 0.371874944998126, "img_id": "503.jpg"}
+{"pred": "101T3690", "raw": "101T3690", "format": "tunis", "ocr_conf": 0.5207429528236389, "low_conf": false, "frags": ["101", "تنن", "3690"], "t_ocr": 0.44891818999894895, "img_id": "504.jpg"}
+{"pred": "", "raw": "8032T136", "format": null, "ocr_conf": 0.4294387830613431, "low_conf": false, "frags": ["8032تونن136"], "t_ocr": 0.32289713800128084, "img_id": "505.jpg"}
+{"pred": "11T7304", "raw": "11T7304", "format": "tunis", "ocr_conf": 0.3270052360477328, "low_conf": false, "frags": ["رنن 11ا", "7304"], "t_ocr": 0.427104854999925, "img_id": "506.jpg"}
+{"pred": "730N", "raw": "730N", "format": "rs_nt", "ocr_conf": 0.11786720925520254, "low_conf": false, "frags": ["730"], "t_ocr": 0.2708325550011068, "img_id": "507.jpg"}
+{"pred": "7T50", "raw": "7T50", "format": "tunis", "ocr_conf": 0.16300221171077983, "low_conf": false, "frags": ["&7", "50L"], "t_ocr": 0.26245232400106033, "img_id": "508.jpg"}
+{"pred": "103679N", "raw": "103679N", "format": "rs_nt", "ocr_conf": 0.9301191268062216, "low_conf": false, "frags": ["103679"], "t_ocr": 0.21424214700164157, "img_id": "51.jpg"}
+{"pred": "95T130", "raw": "95T130", "format": "tunis", "ocr_conf": 0.9294392679077869, "low_conf": false, "frags": ["95", "وس", "130"], "t_ocr": 0.5009072930006369, "img_id": "511.jpg"}
+{"pred": "", "raw": "5590T167", "format": null, "ocr_conf": 0.6974823884432925, "low_conf": false, "frags": ["5590تونن 167"], "t_ocr": 0.35409409400017466, "img_id": "512.jpg"}
+{"pred": "64T2661", "raw": "64T2661", "format": "tunis", "ocr_conf": 0.7861850643685665, "low_conf": false, "frags": ["64", "تونن", "2661"], "t_ocr": 0.6610927150031785, "img_id": "514.jpg"}
+{"pred": "133T9146", "raw": "133T9146", "format": "tunis", "ocr_conf": 0.37337176473496414, "low_conf": false, "frags": ["نون 133", "9146"], "t_ocr": 0.2901244719978422, "img_id": "515.jpg"}
+{"pred": "180T228", "raw": "180T228", "format": "tunis", "ocr_conf": 0.9996369542364884, "low_conf": false, "frags": ["180", "زذ", "228"], "t_ocr": 0.47762234499896294, "img_id": "516.jpg"}
+{"pred": "00N", "raw": "00N", "format": "rs_nt", "ocr_conf": 0.2833085072297396, "low_conf": false, "frags": ["!00"], "t_ocr": 0.22827471499840613, "img_id": "517.jpg"}
+{"pred": "149T7951", "raw": "149T7951", "format": "tunis", "ocr_conf": 0.5057865333188861, "low_conf": false, "frags": ["149", "تونس", "7951:"], "t_ocr": 0.4909104030011804, "img_id": "518.jpg"}
+{"pred": "160T1641", "raw": "160T1641", "format": "tunis", "ocr_conf": 0.9754629135131836, "low_conf": false, "frags": ["160", "تونىن", "1641"], "t_ocr": 0.3789005790022202, "img_id": "519.jpg"}
+{"pred": "96T3734", "raw": "96T3734", "format": "tunis", "ocr_conf": 0.6015462279319763, "low_conf": false, "frags": ["96", "تونىن", "3734"], "t_ocr": 0.3752022240005317, "img_id": "52.jpg"}
+{"pred": "", "raw": "8892T90", "format": null, "ocr_conf": 0.978787098599001, "low_conf": false, "frags": ["8892 تونىت 90"], "t_ocr": 0.28437340799791855, "img_id": "520.jpg"}
+{"pred": "", "raw": "1451T103", "format": null, "ocr_conf": 0.2101040846403771, "low_conf": false, "frags": ["1451تون103"], "t_ocr": 0.265129192997847, "img_id": "523.jpg"}
+{"pred": "8N", "raw": "8N", "format": "rs_nt", "ocr_conf": 0.09233286094613291, "low_conf": false, "frags": ["م", "٨"], "t_ocr": 0.5204247629990277, "img_id": "524.jpg"}
+{"pred": "70T296", "raw": "70T296", "format": "tunis", "ocr_conf": 0.15291550014147903, "low_conf": false, "frags": ["70", "رتا", "296|"], "t_ocr": 0.45551547200011555, "img_id": "525.jpg"}
+{"pred": "108T4002", "raw": "108T4002", "format": "tunis", "ocr_conf": 0.9880023869250321, "low_conf": false, "frags": ["108", "تونىن", "4002"], "t_ocr": 0.44069662999754655, "img_id": "527.jpg"}
+{"pred": "0N", "raw": "0N", "format": "rs_nt", "ocr_conf": 0.07211749469019135, "low_conf": false, "frags": ["0ا"], "t_ocr": 0.22043315500195604, "img_id": "528.jpg"}
+{"pred": "", "raw": "5257T67", "format": null, "ocr_conf": 0.6631717491616214, "low_conf": false, "frags": ["5257 تونن 67"], "t_ocr": 0.28929205200256547, "img_id": "529.jpg"}
+{"pred": "52T55", "raw": "52T55", "format": "tunis", "ocr_conf": 0.3690305607650653, "low_conf": false, "frags": ["[52", "ك٥٥"], "t_ocr": 0.26656992599964724, "img_id": "530.jpg"}
+{"pred": "81T4557", "raw": "81T4557", "format": "tunis", "ocr_conf": 0.2884361147880554, "low_conf": false, "frags": ["| 81", "تونىت", "4٥٥٧"], "t_ocr": 0.48413618999984465, "img_id": "531.jpg"}
+{"pred": "73T1617", "raw": "73T1617", "format": "tunis", "ocr_conf": 0.50224769115448, "low_conf": false, "frags": ["|73", "1617"], "t_ocr": 0.31586455299839145, "img_id": "532.jpg"}
+{"pred": "167T5102", "raw": "167T5102", "format": "tunis", "ocr_conf": 0.9998559355735779, "low_conf": false, "frags": ["167", "تونىت", "5102"], "t_ocr": 0.5372705970003153, "img_id": "534.jpg"}
+{"pred": "121T237", "raw": "121T237", "format": "tunis", "ocr_conf": 0.5908795595169067, "low_conf": false, "frags": ["121", "تونىن", "237"], "t_ocr": 0.44024935900233686, "img_id": "535.jpg"}
+{"pred": "06T9955", "raw": "06T9955", "format": "tunis", "ocr_conf": 0.8789883993872853, "low_conf": false, "frags": ["06", "تونى", "9955"], "t_ocr": 0.5388810910008033, "img_id": "537.jpg"}
+{"pred": "118T27", "raw": "118T27", "format": "tunis", "ocr_conf": 0.3723979333298991, "low_conf": false, "frags": ["118", "27"], "t_ocr": 0.2613350440005888, "img_id": "54.jpg"}
+{"pred": "116T3", "raw": "116T3", "format": "tunis", "ocr_conf": 0.8873540422508881, "low_conf": false, "frags": ["116", "تونىن", "87[3"], "t_ocr": 0.417266386000847, "img_id": "540.jpg"}
+{"pred": "615T533", "raw": "615T533", "format": "tunis", "ocr_conf": 0.38550603233296976, "low_conf": false, "frags": ["٦1٥", "533"], "t_ocr": 0.2688760899982299, "img_id": "541.jpg"}
+{"pred": "100T9345", "raw": "100T9345", "format": "tunis", "ocr_conf": 0.646450400352478, "low_conf": false, "frags": [".100", "تونس", "`9345'"], "t_ocr": 0.5998633880008128, "img_id": "544.jpg"}
+{"pred": "", "raw": "4884T110", "format": null, "ocr_conf": 0.5839683727005444, "low_conf": false, "frags": ["4884 تونن 110"], "t_ocr": 0.42363897700124653, "img_id": "545.jpg"}
+{"pred": "87T8179", "raw": "87T8179", "format": "tunis", "ocr_conf": 0.9916045079521292, "low_conf": false, "frags": ["87", "تونىن", "8179"], "t_ocr": 0.41603217200099607, "img_id": "546.jpg"}
+{"pred": "", "raw": "7878T165", "format": null, "ocr_conf": 0.681420845803324, "low_conf": false, "frags": ["7878 تون 165"], "t_ocr": 0.2387716020020889, "img_id": "548.jpg"}
+{"pred": "62T9920", "raw": "62T9920", "format": "tunis", "ocr_conf": 0.9718297795607493, "low_conf": false, "frags": ["62", "ام", "9920"], "t_ocr": 0.5635484070007806, "img_id": "549.jpg"}
+{"pred": "389T7", "raw": "389T7", "format": "tunis", "ocr_conf": 0.019001143840253264, "low_conf": false, "frags": ["389ج.7نا"], "t_ocr": 0.3216853789999732, "img_id": "55.jpg"}
+{"pred": "1T0703", "raw": "1T0703", "format": "tunis", "ocr_conf": 0.27325114607810974, "low_conf": false, "frags": ["1l6", "0703"], "t_ocr": 0.3004023820030852, "img_id": "550.jpg"}
+{"pred": "", "raw": "63T74710", "format": null, "ocr_conf": 0.33366838617121836, "low_conf": false, "frags": ["[63", "74710"], "t_ocr": 0.33414949999860255, "img_id": "551.jpg"}
+{"pred": "94T8974", "raw": "94T8974", "format": "tunis", "ocr_conf": 0.44052614370940857, "low_conf": false, "frags": ["94", "نولس", ",8974"], "t_ocr": 0.4244534229983401, "img_id": "554.jpg"}
+{"pred": "", "raw": "4034T142", "format": null, "ocr_conf": 0.4194373240543702, "low_conf": false, "frags": ["4034 تونن 142"], "t_ocr": 0.29324671200083685, "img_id": "555.jpg"}
+{"pred": "188T1222", "raw": "188T1222", "format": "tunis", "ocr_conf": 0.987639034617383, "low_conf": false, "frags": ["188", "تونىن", "1222"], "t_ocr": 0.3897546920015884, "img_id": "558.jpg"}
+{"pred": "163T8312", "raw": "163T8312", "format": "tunis", "ocr_conf": 0.9923836588859558, "low_conf": false, "frags": ["163", "توتىن", "8312"], "t_ocr": 0.478538004001166, "img_id": "559.jpg"}
+{"pred": "121T237", "raw": "121T237", "format": "tunis", "ocr_conf": 0.9992057958177619, "low_conf": false, "frags": ["121", "تونىن |", "237"], "t_ocr": 0.433683599003416, "img_id": "56.jpg"}
+{"pred": "195T660", "raw": "195T660", "format": "tunis", "ocr_conf": 0.17642175322455156, "low_conf": false, "frags": ["195", "تونىن", "660"], "t_ocr": 0.47776509300092584, "img_id": "563.jpg"}
+{"pred": "", "raw": "0885T132", "format": null, "ocr_conf": 0.33427206395469095, "low_conf": false, "frags": ["0885 قض132."], "t_ocr": 0.3788181819982128, "img_id": "564.jpg"}
+{"pred": "94T1365", "raw": "94T1365", "format": "tunis", "ocr_conf": 0.19348907172261126, "low_conf": false, "frags": ["|94", "تونىن", "1365"], "t_ocr": 0.41981438800212345, "img_id": "565.jpg"}
+{"pred": "50T5526", "raw": "50T5526", "format": "tunis", "ocr_conf": 0.373781544360081, "low_conf": false, "frags": ["50", "ر", "5526/"], "t_ocr": 0.42620324499876006, "img_id": "566.jpg"}
+{"pred": "91N", "raw": "91N", "format": "rs_nt", "ocr_conf": 0.4545343572577581, "low_conf": false, "frags": ["91"], "t_ocr": 0.249938402997941, "img_id": "567.jpg"}
+{"pred": "046T122", "raw": "046T122", "format": "tunis", "ocr_conf": 0.1222694771272065, "low_conf": false, "frags": ["آ046 تون 122"], "t_ocr": 0.32493174499904853, "img_id": "569.jpg"}
+{"pred": "", "raw": "4350T52", "format": null, "ocr_conf": 0.449029147548686, "low_conf": false, "frags": ["4350 فونس 52"], "t_ocr": 0.3384159590023046, "img_id": "57.jpg"}
+{"pred": "79T2589", "raw": "79T2589", "format": "tunis", "ocr_conf": 0.9820954527483713, "low_conf": false, "frags": ["79", "2589"], "t_ocr": 0.33043403899864643, "img_id": "570.jpg"}
+{"pred": "126T4230", "raw": "126T4230", "format": "tunis", "ocr_conf": 0.4412436035995307, "low_conf": false, "frags": ["126", "4230 تونس `"], "t_ocr": 0.49065131500174175, "img_id": "571.jpg"}
+{"pred": "151T0095", "raw": "151T0095", "format": "tunis", "ocr_conf": 0.5297549366950989, "low_conf": false, "frags": ["151", "تونىت", "0095"], "t_ocr": 0.4790081809987896, "img_id": "572.jpg"}
+{"pred": "", "raw": "6789T105", "format": null, "ocr_conf": 0.7067894706620746, "low_conf": false, "frags": ["6789 تونس 105"], "t_ocr": 0.46673876400018344, "img_id": "573.jpg"}
+{"pred": "98T528", "raw": "98T528", "format": "tunis", "ocr_conf": 0.938660316797633, "low_conf": false, "frags": ["98", "ونن", "528"], "t_ocr": 0.46975968499828014, "img_id": "574.jpg"}
+{"pred": "145T1093", "raw": "145T1093", "format": "tunis", "ocr_conf": 0.6192119906252584, "low_conf": false, "frags": ["تونس 145", "1093"], "t_ocr": 0.40475281799808727, "img_id": "575.jpg"}
+{"pred": "72T6300", "raw": "72T6300", "format": "tunis", "ocr_conf": 0.7265150075265262, "low_conf": false, "frags": ["72", "6300"], "t_ocr": 0.291159909000271, "img_id": "576.jpg"}
+{"pred": "156T864", "raw": "156T864", "format": "tunis", "ocr_conf": 0.5692180503880734, "low_conf": false, "frags": ["156", "تونىت", "864"], "t_ocr": 0.5507710910023889, "img_id": "577.jpg"}
+{"pred": "81T8729", "raw": "81T8729", "format": "tunis", "ocr_conf": 0.7021020650863647, "low_conf": false, "frags": ["81", "8729"], "t_ocr": 0.31412436500249896, "img_id": "578.jpg"}
+{"pred": "", "raw": "0723T53", "format": null, "ocr_conf": 0.45365400916800847, "low_conf": false, "frags": ["0723 تونن 53"], "t_ocr": 0.34164068500103895, "img_id": "579.jpg"}
+{"pred": "187T2381", "raw": "187T2381", "format": "tunis", "ocr_conf": 0.6812567710876465, "low_conf": false, "frags": ["187", "تونن", "2381"], "t_ocr": 0.43428004999805125, "img_id": "58.jpg"}
+{"pred": "55T5239", "raw": "55T5239", "format": "tunis", "ocr_conf": 0.09256223125640438, "low_conf": false, "frags": ["[55&;5239"], "t_ocr": 0.5964441629985231, "img_id": "580.jpg"}
+{"pred": "7570N", "raw": "7570N", "format": "rs_nt", "ocr_conf": 0.10137622058391571, "low_conf": false, "frags": ["7570"], "t_ocr": 0.3701601530010521, "img_id": "582.jpg"}
+{"pred": "60T07", "raw": "60T07", "format": "tunis", "ocr_conf": 0.485728769859678, "low_conf": false, "frags": ["60", "تونىن", "8|07"], "t_ocr": 0.47533702999862726, "img_id": "583.jpg"}
+{"pred": "278T177", "raw": "278T177", "format": "tunis", "ocr_conf": 0.09651663689196537, "low_conf": false, "frags": ["!278 توننن 177"], "t_ocr": 0.5650708670000313, "img_id": "584.jpg"}
+{"pred": "87T9294", "raw": "87T9294", "format": "tunis", "ocr_conf": 0.4983091950416565, "low_conf": false, "frags": ["87", "تونن", "9294"], "t_ocr": 0.42689320700083044, "img_id": "585.jpg"}
+{"pred": "96T373", "raw": "96T373", "format": "tunis", "ocr_conf": 0.15563738346099854, "low_conf": false, "frags": ["96", "تونىن", "373/"], "t_ocr": 0.4261591149988817, "img_id": "586.jpg"}
+{"pred": "89T7122", "raw": "89T7122", "format": "tunis", "ocr_conf": 0.9155849143857406, "low_conf": false, "frags": ["89", "7122"], "t_ocr": 0.5109384280003724, "img_id": "588.jpg"}
+{"pred": "132T820", "raw": "132T820", "format": "tunis", "ocr_conf": 0.967089056968689, "low_conf": false, "frags": ["132", "ثلل", "820"], "t_ocr": 0.3628771340008825, "img_id": "589.jpg"}
+{"pred": "179T712", "raw": "179T712", "format": "tunis", "ocr_conf": 0.045168668031692505, "low_conf": false, "frags": ["179", "تونىن", "ا712"], "t_ocr": 0.4734078159999626, "img_id": "59.jpg"}
+{"pred": "78T1278", "raw": "78T1278", "format": "tunis", "ocr_conf": 0.6791680455207825, "low_conf": false, "frags": [".78", "9", "1278"], "t_ocr": 0.4644671489986649, "img_id": "590.jpg"}
+{"pred": "93T4591", "raw": "93T4591", "format": "tunis", "ocr_conf": 0.7832548022270203, "low_conf": false, "frags": ["93", "تونس", "4591"], "t_ocr": 0.44449017900114995, "img_id": "591.jpg"}
+{"pred": "94T8974", "raw": "94T8974", "format": "tunis", "ocr_conf": 0.8534738222584844, "low_conf": false, "frags": ["94", "تون", ",8974"], "t_ocr": 0.4034718770017207, "img_id": "593.jpg"}
+{"pred": "", "raw": "1334T106", "format": null, "ocr_conf": 0.8279400744982357, "low_conf": false, "frags": ["1334 تونت 106"], "t_ocr": 0.35821074200066505, "img_id": "594.jpg"}
+{"pred": "00T5864", "raw": "00T5864", "format": "tunis", "ocr_conf": 0.3318454325199127, "low_conf": false, "frags": ["00", " تونىت", "5864"], "t_ocr": 0.44370397600141587, "img_id": "595.jpg"}
+{"pred": "8N", "raw": "8N", "format": "rs_nt", "ocr_conf": 0.15034266666173668, "low_conf": false, "frags": ["٨", "اآلآثا"], "t_ocr": 0.4813132310009678, "img_id": "596.jpg"}
+{"pred": "179T159", "raw": "179T159", "format": "tunis", "ocr_conf": 0.37360549568793705, "low_conf": false, "frags": ["179", "159"], "t_ocr": 0.2667350669980806, "img_id": "598.jpg"}
+{"pred": "", "raw": "2765T125", "format": null, "ocr_conf": 0.9299317170608696, "low_conf": false, "frags": ["2765 تون 125"], "t_ocr": 0.34621974200126715, "img_id": "599.jpg"}
+{"pred": "9T5", "raw": "9T5", "format": "tunis", "ocr_conf": 0.13657057496231823, "low_conf": false, "frags": ["9ثن ٥"], "t_ocr": 0.351729908001289, "img_id": "60.jpg"}
+{"pred": "", "raw": "4924T705", "format": null, "ocr_conf": 0.5884429770127154, "low_conf": false, "frags": ["4924 تونن 705"], "t_ocr": 0.2744851520001248, "img_id": "600.jpg"}
+{"pred": "307T60", "raw": "307T60", "format": "tunis", "ocr_conf": 0.45772568167811717, "low_conf": false, "frags": ["307 تون 60"], "t_ocr": 0.28622065700255916, "img_id": "601.jpg"}
+{"pred": "6T9884", "raw": "6T9884", "format": "tunis", "ocr_conf": 0.28590310869221014, "low_conf": false, "frags": ["٦", "9884]"], "t_ocr": 0.3401978619986039, "img_id": "602.jpg"}
+{"pred": "", "raw": "0576T112", "format": null, "ocr_conf": 0.6619311161162842, "low_conf": false, "frags": ["0576 تونس 112"], "t_ocr": 0.3436909090014524, "img_id": "603.jpg"}
+{"pred": "147T6538", "raw": "147T6538", "format": "tunis", "ocr_conf": 0.5217407225777375, "low_conf": false, "frags": ["147", "تونىن", "6538"], "t_ocr": 0.639583592001145, "img_id": "604.jpg"}
+{"pred": "125T7725", "raw": "125T7725", "format": "tunis", "ocr_conf": 0.9979448091438453, "low_conf": false, "frags": ["125", "7725"], "t_ocr": 0.3501879809991806, "img_id": "605.jpg"}
+{"pred": "172T6302", "raw": "172T6302", "format": "tunis", "ocr_conf": 0.5665551596177189, "low_conf": false, "frags": ["172", "تونن", "6302"], "t_ocr": 0.42263294300209964, "img_id": "606.jpg"}
+{"pred": "", "raw": "9705T02", "format": null, "ocr_conf": 0.06369973034904204, "low_conf": false, "frags": ["9705", "0٢"], "t_ocr": 0.3955400440027006, "img_id": "607.jpg"}
+{"pred": "", "raw": "3160T163", "format": null, "ocr_conf": 0.37820125157791173, "low_conf": false, "frags": ["3160 توئن 163"], "t_ocr": 0.2756310900003882, "img_id": "608.jpg"}
+{"pred": "60T9658", "raw": "60T9658", "format": "tunis", "ocr_conf": 0.7115652057085846, "low_conf": false, "frags": ["60", "|9658 تونن"], "t_ocr": 0.338937137999892, "img_id": "609.jpg"}
+{"pred": "437T77", "raw": "437T77", "format": "tunis", "ocr_conf": 0.5628765823796433, "low_conf": false, "frags": ["&437 تون 77"], "t_ocr": 0.47276347300066845, "img_id": "61.jpg"}
+{"pred": "51T5", "raw": "51T5", "format": "tunis", "ocr_conf": 0.3644666373729706, "low_conf": false, "frags": ["٥1", "تن", "Z9[5"], "t_ocr": 0.44724636799946893, "img_id": "610.jpg"}
+{"pred": "182T1135", "raw": "182T1135", "format": "tunis", "ocr_conf": 0.6196189522743225, "low_conf": false, "frags": ["182", "1135"], "t_ocr": 0.25515212599930237, "img_id": "611.jpg"}
+{"pred": "137T9189", "raw": "137T9189", "format": "tunis", "ocr_conf": 0.4658550903180651, "low_conf": false, "frags": ["137", "9189 تونس"], "t_ocr": 0.3606212249978853, "img_id": "612.jpg"}
+{"pred": "", "raw": "37487T140", "format": null, "ocr_conf": 0.344084558843091, "low_conf": false, "frags": ["37487ن140"], "t_ocr": 0.2617230949981604, "img_id": "613.jpg"}
+{"pred": "94T8974", "raw": "94T8974", "format": "tunis", "ocr_conf": 0.2457466804727845, "low_conf": false, "frags": ["94", ",8974`"], "t_ocr": 0.5242161480018694, "img_id": "614.jpg"}
+{"pred": "127T59", "raw": "127T59", "format": "tunis", "ocr_conf": 0.49385664802310425, "low_conf": false, "frags": ["127", "تونس", "59"], "t_ocr": 0.7153196840008604, "img_id": "615.jpg"}
+{"pred": "89T4187", "raw": "89T4187", "format": "tunis", "ocr_conf": 0.9961227774620056, "low_conf": false, "frags": ["89", "تونىن", "4187"], "t_ocr": 0.45461775600051624, "img_id": "616.jpg"}
+{"pred": "6N", "raw": "6N", "format": "rs_nt", "ocr_conf": 0.07920196347860078, "low_conf": false, "frags": ["[", "ظ6"], "t_ocr": 0.3571436789970903, "img_id": "617.jpg"}
+{"pred": "", "raw": "7367T132", "format": null, "ocr_conf": 0.6122174360541464, "low_conf": false, "frags": ["7367 تونى 132"], "t_ocr": 0.4315310700003465, "img_id": "619.jpg"}
+{"pred": "", "raw": "5039T120", "format": null, "ocr_conf": 0.4494548505231592, "low_conf": false, "frags": ["_5039 تونمن 120"], "t_ocr": 0.3682313749995956, "img_id": "62.jpg"}
+{"pred": "", "raw": "", "format": null, "ocr_conf": 0.0, "low_conf": false, "frags": [], "t_ocr": 0.05049224899994442, "img_id": "621.jpg"}
+{"pred": "88T7703", "raw": "88T7703", "format": "tunis", "ocr_conf": 0.9985997080802917, "low_conf": false, "frags": ["88", "زنن", "7703"], "t_ocr": 0.41213827799947467, "img_id": "622.jpg"}
+{"pred": "64T7992", "raw": "64T7992", "format": "tunis", "ocr_conf": 0.2919628533531688, "low_conf": false, "frags": ["64", "7992 توئىن"], "t_ocr": 0.34607251200213796, "img_id": "623.jpg"}
+{"pred": "", "raw": "5372T5", "format": null, "ocr_conf": 0.09341237044872713, "low_conf": false, "frags": ["/g 5372ن5["], "t_ocr": 0.4136785800001235, "img_id": "624.jpg"}
+{"pred": "12N", "raw": "12N", "format": "rs_nt", "ocr_conf": 0.8757096014164077, "low_conf": false, "frags": ["12"], "t_ocr": 0.481414361998759, "img_id": "625.jpg"}
+{"pred": "", "raw": "2415T138", "format": null, "ocr_conf": 0.7121249049775461, "low_conf": false, "frags": ["2415 تونن 138"], "t_ocr": 0.3778847930007032, "img_id": "626.jpg"}
+{"pred": "", "raw": "6377T77", "format": null, "ocr_conf": 0.642069025217498, "low_conf": false, "frags": ["6377 تونن 77"], "t_ocr": 0.8597662799984391, "img_id": "627.jpg"}
+{"pred": "1085N", "raw": "1085N", "format": "rs_nt", "ocr_conf": 0.8491640686988831, "low_conf": false, "frags": ["تخخنا", "1085"], "t_ocr": 0.42123261199958506, "img_id": "629.jpg"}
+{"pred": "590T133", "raw": "590T133", "format": "tunis", "ocr_conf": 0.15391869863212657, "low_conf": false, "frags": ["&590 تونن133"], "t_ocr": 0.32288183799755643, "img_id": "63.jpg"}
+{"pred": "68T6341", "raw": "68T6341", "format": "tunis", "ocr_conf": 0.9994430326905692, "low_conf": false, "frags": ["68", "تونىن", "6341"], "t_ocr": 0.4609421499990276, "img_id": "630.jpg"}
+{"pred": "95T4837", "raw": "95T4837", "format": "tunis", "ocr_conf": 0.664889917580099, "low_conf": false, "frags": ["ن 95", "4837"], "t_ocr": 0.3466201449991786, "img_id": "631.jpg"}
+{"pred": "16T953", "raw": "16T953", "format": "tunis", "ocr_conf": 0.6367281963328102, "low_conf": false, "frags": ["16", "تونىن", "953"], "t_ocr": 0.47809291600060533, "img_id": "632.jpg"}
+{"pred": "13T9996", "raw": "13T9996", "format": "tunis", "ocr_conf": 0.23955394667769328, "low_conf": false, "frags": ["تون 13|", "9996"], "t_ocr": 0.43020366699784063, "img_id": "633.jpg"}
+{"pred": "", "raw": "2759T182", "format": null, "ocr_conf": 0.7738388531535182, "low_conf": false, "frags": ["2759 تونت 182"], "t_ocr": 0.4365700829985144, "img_id": "634.jpg"}
+{"pred": "92T025", "raw": "92T025", "format": "tunis", "ocr_conf": 0.2744542144517044, "low_conf": false, "frags": ["92", "تونىن", "025"], "t_ocr": 0.36575241399987135, "img_id": "635.jpg"}
+{"pred": "165T895", "raw": "165T895", "format": "tunis", "ocr_conf": 0.5524919629096985, "low_conf": false, "frags": ["ن165", "895"], "t_ocr": 0.29732451399831916, "img_id": "636.jpg"}
+{"pred": "5T6", "raw": "5T6", "format": "tunis", "ocr_conf": 0.035189371556043625, "low_conf": false, "frags": ["&5", "تن", "6GIE"], "t_ocr": 0.4774007179985347, "img_id": "637.jpg"}
+{"pred": "96T1047", "raw": "96T1047", "format": "tunis", "ocr_conf": 0.6693315076592867, "low_conf": false, "frags": ["96", "تونىن", "1047"], "t_ocr": 0.4592247260006843, "img_id": "638.jpg"}
+{"pred": "101T3690", "raw": "101T3690", "format": "tunis", "ocr_conf": 0.6973588466644287, "low_conf": false, "frags": ["101", "تننن", "3690"], "t_ocr": 0.4591367579996586, "img_id": "64.jpg"}
+{"pred": "155T7119", "raw": "155T7119", "format": "tunis", "ocr_conf": 0.32964345812797546, "low_conf": false, "frags": [".155", "تونىن", "7119"], "t_ocr": 0.4585268260016164, "img_id": "641.jpg"}
+{"pred": "105T122", "raw": "105T122", "format": "tunis", "ocr_conf": 0.5518992284984003, "low_conf": false, "frags": ["105 7 تونس 122"], "t_ocr": 0.4575244309999107, "img_id": "642.jpg"}
+{"pred": "11T92", "raw": "11T92", "format": "tunis", "ocr_conf": 0.05561491847038269, "low_conf": false, "frags": ["11", "قنن", "1?92"], "t_ocr": 0.643042930001684, "img_id": "643.jpg"}
+{"pred": "61T1524", "raw": "61T1524", "format": "tunis", "ocr_conf": 0.5327695097318738, "low_conf": false, "frags": [".٦1", "1524 تونىن"], "t_ocr": 0.4588540010008728, "img_id": "644.jpg"}
+{"pred": "", "raw": "6729T61", "format": null, "ocr_conf": 0.4794716387135079, "low_conf": false, "frags": ["6729 تن 61"], "t_ocr": 0.24634483699992415, "img_id": "645.jpg"}
+{"pred": "", "raw": "4884T110", "format": null, "ocr_conf": 0.4976596245216126, "low_conf": false, "frags": ["4884 تونس 110"], "t_ocr": 0.39081562999854214, "img_id": "646.jpg"}
+{"pred": "135N", "raw": "135N", "format": "rs_nt", "ocr_conf": 0.22790822047367576, "low_conf": false, "frags": ["ننا", "13٥"], "t_ocr": 0.34223964900229475, "img_id": "647.jpg"}
+{"pred": "76T3222", "raw": "76T3222", "format": "tunis", "ocr_conf": 0.9690080285072327, "low_conf": false, "frags": ["76", "توش", "3222"], "t_ocr": 0.6152419809986895, "img_id": "649.jpg"}
+{"pred": "96T373", "raw": "96T373", "format": "tunis", "ocr_conf": 0.49883049726486206, "low_conf": false, "frags": ["96", "تونىن", "373/"], "t_ocr": 0.5099548690013762, "img_id": "65.jpg"}
+{"pred": "179T159", "raw": "179T159", "format": "tunis", "ocr_conf": 0.3295384870176392, "low_conf": false, "frags": ["179", "159 تونس"], "t_ocr": 0.32714440600102535, "img_id": "650.jpg"}
+{"pred": "", "raw": "3458T9", "format": null, "ocr_conf": 0.20704647979739985, "low_conf": false, "frags": ["3458 وفن ما9"], "t_ocr": 0.3845425740000792, "img_id": "652.jpg"}
+{"pred": "82T1546", "raw": "82T1546", "format": "tunis", "ocr_conf": 0.1948350965976715, "low_conf": false, "frags": ["82", "1546"], "t_ocr": 0.30945248999705655, "img_id": "653.jpg"}
+{"pred": "61T2580", "raw": "61T2580", "format": "tunis", "ocr_conf": 0.9062577518851526, "low_conf": false, "frags": ["61", "2580"], "t_ocr": 0.5417993730006856, "img_id": "654.jpg"}
+{"pred": "", "raw": "", "format": null, "ocr_conf": 0.0, "low_conf": false, "frags": ["نناا"], "t_ocr": 0.22989467099978356, "img_id": "655.jpg"}
+{"pred": "106T5997", "raw": "106T5997", "format": "tunis", "ocr_conf": 0.45065929449603076, "low_conf": false, "frags": ["ن106", "5997|"], "t_ocr": 0.35056719400017755, "img_id": "656.jpg"}
+{"pred": "57T290", "raw": "57T290", "format": "tunis", "ocr_conf": 0.5832496346354202, "low_conf": false, "frags": ["57", "تونىن", "290!"], "t_ocr": 0.4314131169994653, "img_id": "657.jpg"}
+{"pred": "", "raw": "5882T93", "format": null, "ocr_conf": 0.38418674947485665, "low_conf": false, "frags": ["5882 توس 93"], "t_ocr": 0.43960745300137205, "img_id": "660.jpg"}
+{"pred": "139T2785", "raw": "139T2785", "format": "tunis", "ocr_conf": 0.45411568697725396, "low_conf": false, "frags": ["قونىن139|", "2785"], "t_ocr": 0.45113831099661184, "img_id": "661.jpg"}
+{"pred": "171T9707", "raw": "171T9707", "format": "tunis", "ocr_conf": 0.9830151200294495, "low_conf": false, "frags": ["171", "تونى", "9707"], "t_ocr": 0.4985227670003951, "img_id": "662.jpg"}
+{"pred": "5T2456", "raw": "5T2456", "format": "tunis", "ocr_conf": 0.3297903151442677, "low_conf": false, "frags": ["٥ت1", "2456"], "t_ocr": 0.35536327499721665, "img_id": "663.jpg"}
+{"pred": "5T7", "raw": "5T7", "format": "tunis", "ocr_conf": 0.034614874457230986, "low_conf": false, "frags": ["٥", "7["], "t_ocr": 0.3713225899991812, "img_id": "664.jpg"}
+{"pred": "9T85", "raw": "9T85", "format": "tunis", "ocr_conf": 0.7580600647926103, "low_conf": false, "frags": ["9?", "85"], "t_ocr": 0.25058256199918105, "img_id": "665.jpg"}
+{"pred": "96T3734", "raw": "96T3734", "format": "tunis", "ocr_conf": 0.4812430793384745, "low_conf": false, "frags": ["96", "تونىن", "3734"], "t_ocr": 0.414048692000506, "img_id": "666.jpg"}
+{"pred": "51T4435", "raw": "51T4435", "format": "tunis", "ocr_conf": 0.18707391119249986, "low_conf": false, "frags": ["51", "4435` تونىن"], "t_ocr": 0.39960454199899687, "img_id": "668.jpg"}
+{"pred": "115T9535", "raw": "115T9535", "format": "tunis", "ocr_conf": 0.13366201519966125, "low_conf": false, "frags": [".11٥", "9٥3٥"], "t_ocr": 0.2849810490006348, "img_id": "669.jpg"}
+{"pred": "3999N", "raw": "3999N", "format": "rs_nt", "ocr_conf": 0.971696674823761, "low_conf": false, "frags": ["3999"], "t_ocr": 0.15447519200097304, "img_id": "67.jpg"}
+{"pred": "157T541", "raw": "157T541", "format": "tunis", "ocr_conf": 0.16337015614055894, "low_conf": false, "frags": ["1٥7", "ا541 + تونت"], "t_ocr": 0.4180160200012324, "img_id": "670.jpg"}
+{"pred": "187T7813", "raw": "187T7813", "format": "tunis", "ocr_conf": 0.9951139688491821, "low_conf": false, "frags": ["187", "7813"], "t_ocr": 0.31015734799802885, "img_id": "671.jpg"}
+{"pred": "63T5091", "raw": "63T5091", "format": "tunis", "ocr_conf": 0.9888025845219669, "low_conf": false, "frags": ["63", "نولس", "5091"], "t_ocr": 0.4900448209991737, "img_id": "672.jpg"}
+{"pred": "162T55", "raw": "162T55", "format": "tunis", "ocr_conf": 0.19520153105258942, "low_conf": false, "frags": ["نن 162", "6l٥٥"], "t_ocr": 0.35717960800320725, "img_id": "674.jpg"}
+{"pred": "129T295", "raw": "129T295", "format": "tunis", "ocr_conf": 0.17470149519719033, "low_conf": false, "frags": ["129", "295"], "t_ocr": 0.27247882899973774, "img_id": "675.jpg"}
+{"pred": "84T248", "raw": "84T248", "format": "tunis", "ocr_conf": 0.6061831442627245, "low_conf": false, "frags": ["[84", "تونىن", "248&"], "t_ocr": 0.49607488800029387, "img_id": "676.jpg"}
+{"pred": "", "raw": "30T392837", "format": null, "ocr_conf": 0.07681569485116495, "low_conf": false, "frags": ["30", "392837"], "t_ocr": 0.48842420900109573, "img_id": "677.jpg"}
+{"pred": "156T775", "raw": "156T775", "format": "tunis", "ocr_conf": 0.9815450453799397, "low_conf": false, "frags": ["156", "تونىن", "775"], "t_ocr": 0.36927275600100984, "img_id": "678.jpg"}
+{"pred": "404T131", "raw": "404T131", "format": "tunis", "ocr_conf": 0.6563449117192097, "low_conf": false, "frags": ["404 تونن 131"], "t_ocr": 0.3361396459986281, "img_id": "679.jpg"}
+{"pred": "171T8084", "raw": "171T8084", "format": "tunis", "ocr_conf": 0.45471951365470886, "low_conf": false, "frags": [".171", "8084"], "t_ocr": 0.2849940460000653, "img_id": "68.jpg"}
+{"pred": "87T382", "raw": "87T382", "format": "tunis", "ocr_conf": 0.35570791418558306, "low_conf": false, "frags": ["87", "ن", "382"], "t_ocr": 0.3489480560019729, "img_id": "680.jpg"}
+{"pred": "121T237", "raw": "121T237", "format": "tunis", "ocr_conf": 0.9991524619114932, "low_conf": false, "frags": ["121", "تونى", "237"], "t_ocr": 0.4412584380006592, "img_id": "681.jpg"}
+{"pred": "65T35", "raw": "65T35", "format": "tunis", "ocr_conf": 0.17437583208084106, "low_conf": false, "frags": ["6٥", "B35&"], "t_ocr": 0.262209475000418, "img_id": "682.jpg"}
+{"pred": "", "raw": "3230T161", "format": null, "ocr_conf": 0.4254730162697595, "low_conf": false, "frags": ["ن3230 تنن 161"], "t_ocr": 0.28457767000145395, "img_id": "683.jpg"}
+{"pred": "", "raw": "9655T1", "format": null, "ocr_conf": 0.15956448236923107, "low_conf": false, "frags": ["965٥ تون 1ق"], "t_ocr": 0.3865895550006826, "img_id": "684.jpg"}
+{"pred": "59T6719", "raw": "59T6719", "format": "tunis", "ocr_conf": 0.7036160061238783, "low_conf": false, "frags": ["59", "تونىن", "6719"], "t_ocr": 0.40888070200162474, "img_id": "686.jpg"}
+{"pred": "95T110", "raw": "95T110", "format": "tunis", "ocr_conf": 0.5383658519726988, "low_conf": false, "frags": ["95", "110!"], "t_ocr": 0.3126649969999562, "img_id": "687.jpg"}
+{"pred": "", "raw": "1111T5779", "format": null, "ocr_conf": 0.8525515186911733, "low_conf": false, "frags": ["نون 1111", ".5779"], "t_ocr": 0.32705595299921697, "img_id": "688.jpg"}
+{"pred": "65T5383", "raw": "65T5383", "format": "tunis", "ocr_conf": 0.1736290622500225, "low_conf": false, "frags": ["{ ٦٥", "5383"], "t_ocr": 0.34761642399826087, "img_id": "689.jpg"}
+{"pred": "", "raw": "", "format": null, "ocr_conf": 0.0, "low_conf": false, "frags": [], "t_ocr": 0.11477279599785106, "img_id": "69.jpg"}
+{"pred": "124T6062", "raw": "124T6062", "format": "tunis", "ocr_conf": 0.8445414900779724, "low_conf": false, "frags": ["124", "تونىن", "6062"], "t_ocr": 0.4916626929989434, "img_id": "690.jpg"}
+{"pred": "", "raw": "1701T116", "format": null, "ocr_conf": 0.5616551982793665, "low_conf": false, "frags": ["1701 توذن 116"], "t_ocr": 0.2923409389986773, "img_id": "691.jpg"}
+{"pred": "8T7292", "raw": "8T7292", "format": "tunis", "ocr_conf": 0.2257422283423914, "low_conf": false, "frags": ["٨{", "تونىن", "7292"], "t_ocr": 0.48931702000118094, "img_id": "692.jpg"}
+{"pred": "77T6823", "raw": "77T6823", "format": "tunis", "ocr_conf": 0.6806723613989696, "low_conf": false, "frags": ["77", "6823 تونس"], "t_ocr": 0.3565386949994718, "img_id": "693.jpg"}
+{"pred": "128T9146", "raw": "128T9146", "format": "tunis", "ocr_conf": 0.9990027849215114, "low_conf": false, "frags": ["128", "نمن", "9146"], "t_ocr": 0.43323147800037987, "img_id": "694.jpg"}
+{"pred": "04T9", "raw": "04T9", "format": "tunis", "ocr_conf": 0.45090834175358063, "low_conf": false, "frags": ["04", "آفن", "٥ 4 9"], "t_ocr": 0.6137964039990038, "img_id": "695.jpg"}
+{"pred": "277N", "raw": "277N", "format": "rs_nt", "ocr_conf": 0.7615061445842917, "low_conf": false, "frags": ["IE", "277"], "t_ocr": 0.27887754399853293, "img_id": "696.jpg"}
+{"pred": "90T5", "raw": "90T5", "format": "tunis", "ocr_conf": 0.22504760546620742, "low_conf": false, "frags": ["حظذا", "9٠س", "١ها 7 ٥"], "t_ocr": 0.7174528430005012, "img_id": "697.jpg"}
+{"pred": "188T543", "raw": "188T543", "format": "tunis", "ocr_conf": 0.4301565128456438, "low_conf": false, "frags": ["188", "فونن", "543 /"], "t_ocr": 0.39610940700003994, "img_id": "698.jpg"}
+{"pred": "2131N", "raw": "2131N", "format": "rs_nt", "ocr_conf": 0.9999099373817444, "low_conf": false, "frags": ["2131"], "t_ocr": 0.2690395350000472, "img_id": "699.jpg"}
+{"pred": "180T7750", "raw": "180T7750", "format": "tunis", "ocr_conf": 0.3142561614513397, "low_conf": false, "frags": ["180", "7750"], "t_ocr": 0.26301087999672745, "img_id": "7.jpg"}
+{"pred": "150T536", "raw": "150T536", "format": "tunis", "ocr_conf": 0.6278027771913031, "low_conf": false, "frags": ["150", "536 تونن"], "t_ocr": 0.46832563299903995, "img_id": "70.jpg"}
+{"pred": "111T5779", "raw": "111T5779", "format": "tunis", "ocr_conf": 0.7469653041999915, "low_conf": false, "frags": ["تونن 111", "5779"], "t_ocr": 0.32887237899922184, "img_id": "700.jpg"}
+{"pred": "85T1161", "raw": "85T1161", "format": "tunis", "ocr_conf": 0.05211687024221524, "low_conf": false, "frags": ["!8٥", "1161 تزنن"], "t_ocr": 0.553490079997573, "img_id": "701.jpg"}
+{"pred": "104T489", "raw": "104T489", "format": "tunis", "ocr_conf": 0.7988940981426852, "low_conf": false, "frags": ["104", "توىىن", "489"], "t_ocr": 0.48836987399772624, "img_id": "702.jpg"}
+{"pred": "69T4187", "raw": "69T4187", "format": "tunis", "ocr_conf": 0.5937318119501442, "low_conf": false, "frags": ["69", "تونن", "4187"], "t_ocr": 0.6469720390014118, "img_id": "703.jpg"}
+{"pred": "82T500", "raw": "82T500", "format": "tunis", "ocr_conf": 0.13106490671634674, "low_conf": false, "frags": ["82", "ا500"], "t_ocr": 0.4664323799988779, "img_id": "704.jpg"}
+{"pred": "", "raw": "4328T92", "format": null, "ocr_conf": 0.509424272560704, "low_conf": false, "frags": ["4328 تونن 92"], "t_ocr": 0.49138187400239985, "img_id": "705.jpg"}
+{"pred": "2811N", "raw": "2811N", "format": "rs_nt", "ocr_conf": 0.41585397232272103, "low_conf": false, "frags": ["وا", ",2811"], "t_ocr": 0.42082165400279337, "img_id": "706.jpg"}
+{"pred": "135T4716", "raw": "135T4716", "format": "tunis", "ocr_conf": 0.5637416613616245, "low_conf": false, "frags": ["135", "4716. تونىن"], "t_ocr": 0.4456876830008696, "img_id": "707.jpg"}
+{"pred": "", "raw": "9640T62", "format": null, "ocr_conf": 0.7949415439298053, "low_conf": false, "frags": ["9640 قونن 62"], "t_ocr": 0.30216375699819764, "img_id": "71.jpg"}
+{"pred": "102T6927", "raw": "102T6927", "format": "tunis", "ocr_conf": 0.5228501999627636, "low_conf": false, "frags": ["102", "6927 توسن"], "t_ocr": 0.4290998889991897, "img_id": "710.jpg"}
+{"pred": "", "raw": "6789T105", "format": null, "ocr_conf": 0.29348357268584546, "low_conf": false, "frags": ["]6789 ثون 105"], "t_ocr": 0.48628077900139033, "img_id": "711.jpg"}
+{"pred": "118T959", "raw": "118T959", "format": "tunis", "ocr_conf": 0.9995690270665817, "low_conf": false, "frags": ["118", "959"], "t_ocr": 0.4729433610009437, "img_id": "712.jpg"}
+{"pred": "45T6590", "raw": "45T6590", "format": "tunis", "ocr_conf": 0.3927927315235138, "low_conf": false, "frags": ["45", "6590"], "t_ocr": 0.2946231460009585, "img_id": "713.jpg"}
+{"pred": "62T9734", "raw": "62T9734", "format": "tunis", "ocr_conf": 0.656462200603978, "low_conf": false, "frags": ["تونىن 62", "9734"], "t_ocr": 0.3848640069991234, "img_id": "715.jpg"}
+{"pred": "9T0579", "raw": "9T0579", "format": "tunis", "ocr_conf": 0.06733257878646325, "low_conf": false, "frags": ["9", "]0579 تنن"], "t_ocr": 0.5150501110001642, "img_id": "716.jpg"}
+{"pred": "133T916", "raw": "133T916", "format": "tunis", "ocr_conf": 0.3306357839493896, "low_conf": false, "frags": [".133", "٧", "; 916"], "t_ocr": 0.45479299499857007, "img_id": "717.jpg"}
+{"pred": "146T1066", "raw": "146T1066", "format": "tunis", "ocr_conf": 0.5265253186225891, "low_conf": false, "frags": ["146", "تونىت", "1066"], "t_ocr": 0.5800063770002453, "img_id": "718.jpg"}
+{"pred": "191T5373", "raw": "191T5373", "format": "tunis", "ocr_conf": 0.5390381568421013, "low_conf": false, "frags": ["191", "5373 تونش"], "t_ocr": 0.39825586599909, "img_id": "720.jpg"}
+{"pred": "167T2217", "raw": "167T2217", "format": "tunis", "ocr_conf": 0.7230015993118286, "low_conf": false, "frags": ["167", "قوش", "2217"], "t_ocr": 0.48097776400027215, "img_id": "721.jpg"}
+{"pred": "74T16", "raw": "74T16", "format": "tunis", "ocr_conf": 0.15807117523714473, "low_conf": false, "frags": ["74", "با تزنن", "16"], "t_ocr": 0.6644812630001979, "img_id": "722.jpg"}
+{"pred": "", "raw": "4378T77", "format": null, "ocr_conf": 0.4644182601212521, "low_conf": false, "frags": ["4378 تونن 77"], "t_ocr": 0.3575102249997144, "img_id": "723.jpg"}
+{"pred": "1T1653", "raw": "1T1653", "format": "tunis", "ocr_conf": 0.03531099241175936, "low_conf": false, "frags": ["1[", "تونى", "1653"], "t_ocr": 0.4941940409989911, "img_id": "724.jpg"}
+{"pred": "146T5543", "raw": "146T5543", "format": "tunis", "ocr_conf": 0.684741627298122, "low_conf": false, "frags": ["146", ";5543"], "t_ocr": 0.3627255680003145, "img_id": "725.jpg"}
+{"pred": "", "raw": "3647T163", "format": null, "ocr_conf": 0.6829808380762519, "low_conf": false, "frags": ["3647 تونت 163"], "t_ocr": 0.31935757199971704, "img_id": "726.jpg"}
+{"pred": "", "raw": "4578T155", "format": null, "ocr_conf": 0.4779437608316474, "low_conf": false, "frags": ["4578 تونض 155"], "t_ocr": 0.3594875240014517, "img_id": "727.jpg"}
+{"pred": "15N", "raw": "15N", "format": "rs_nt", "ocr_conf": 0.09203999910692251, "low_conf": false, "frags": ["١٥"], "t_ocr": 0.3549556589969143, "img_id": "728.jpg"}
+{"pred": "1T95", "raw": "1T95", "format": "tunis", "ocr_conf": 0.032435976298853864, "low_conf": false, "frags": [".1[8", "95k"], "t_ocr": 0.3977496120023716, "img_id": "73.jpg"}
+{"pred": "152T4908", "raw": "152T4908", "format": "tunis", "ocr_conf": 0.14723402870038102, "low_conf": false, "frags": [";ن152", "4908"], "t_ocr": 0.36890967799990904, "img_id": "731.jpg"}
+{"pred": "89T4187", "raw": "89T4187", "format": "tunis", "ocr_conf": 0.6073932521470108, "low_conf": false, "frags": ["89", "تون", "4187"], "t_ocr": 0.4428150159983488, "img_id": "732.jpg"}
+{"pred": "5T2637", "raw": "5T2637", "format": "tunis", "ocr_conf": 0.19529351888248964, "low_conf": false, "frags": ["٥  ه", "قونىن", "2637"], "t_ocr": 0.6400839460002317, "img_id": "733.jpg"}
+{"pred": "6603N", "raw": "6603N", "format": "rs_nt", "ocr_conf": 0.5673564064252239, "low_conf": false, "frags": ["شلا", "6603|"], "t_ocr": 0.3993727069973829, "img_id": "735.jpg"}
+{"pred": "90T9848", "raw": "90T9848", "format": "tunis", "ocr_conf": 0.9988724589347839, "low_conf": false, "frags": ["90", "س", "9848"], "t_ocr": 0.48640851199888857, "img_id": "736.jpg"}
+{"pred": "", "raw": "6926T119", "format": null, "ocr_conf": 0.7976538223230938, "low_conf": false, "frags": ["6926 تونىن 119"], "t_ocr": 0.35211581499970634, "img_id": "737.jpg"}
+{"pred": "131T954", "raw": "131T954", "format": "tunis", "ocr_conf": 0.6328197586768632, "low_conf": false, "frags": ["131", "954 تونىن"], "t_ocr": 0.4012902510003187, "img_id": "738.jpg"}
+{"pred": "", "raw": "14511T103", "format": null, "ocr_conf": 0.12817230659006865, "low_conf": false, "frags": ["14511 تزنن 103"], "t_ocr": 0.27140472999963094, "img_id": "739.jpg"}
+{"pred": "139T8869", "raw": "139T8869", "format": "tunis", "ocr_conf": 0.4398023721426352, "low_conf": false, "frags": ["139", "ترنى", "8869"], "t_ocr": 0.5656294330001401, "img_id": "74.jpg"}
+{"pred": "191T1556", "raw": "191T1556", "format": "tunis", "ocr_conf": 0.3749179092414422, "low_conf": false, "frags": ["191", "1٥٥6 تونن"], "t_ocr": 0.4250359700017725, "img_id": "740.jpg"}
+{"pred": "55T33", "raw": "55T33", "format": "tunis", "ocr_conf": 0.4655570061738672, "low_conf": false, "frags": ["5٥تنن33"], "t_ocr": 0.3095655290017021, "img_id": "741.jpg"}
+{"pred": "164T9653", "raw": "164T9653", "format": "tunis", "ocr_conf": 0.9530782103538513, "low_conf": false, "frags": ["164", "تونىن", "9653"], "t_ocr": 0.519773661999352, "img_id": "742.jpg"}
+{"pred": "", "raw": "2878T146", "format": null, "ocr_conf": 0.28004771897702774, "low_conf": false, "frags": ["2878 وش 146"], "t_ocr": 0.38586398899860797, "img_id": "745.jpg"}
+{"pred": "5T360", "raw": "5T360", "format": "tunis", "ocr_conf": 0.13257642140738737, "low_conf": false, "frags": ["٥", "360"], "t_ocr": 0.274042646997259, "img_id": "746.jpg"}
+{"pred": "153T7132", "raw": "153T7132", "format": "tunis", "ocr_conf": 0.9985756874084473, "low_conf": false, "frags": ["153", "تونن", "7132"], "t_ocr": 0.4530123049989925, "img_id": "747.jpg"}
+{"pred": "398T24", "raw": "398T24", "format": "tunis", "ocr_conf": 0.6608566261799932, "low_conf": false, "frags": ["398 1 تون 24"], "t_ocr": 0.44428682799843955, "img_id": "748.jpg"}
+{"pred": "63T766", "raw": "63T766", "format": "tunis", "ocr_conf": 0.42078783472910297, "low_conf": false, "frags": ["63", "766 تونن"], "t_ocr": 0.3388962309982162, "img_id": "749.jpg"}
+{"pred": "68T375", "raw": "68T375", "format": "tunis", "ocr_conf": 0.5679293870925903, "low_conf": false, "frags": ["68", "زدر", "375$"], "t_ocr": 0.5296304099974805, "img_id": "75.jpg"}
+{"pred": "99T230", "raw": "99T230", "format": "tunis", "ocr_conf": 0.4649670613254228, "low_conf": false, "frags": ["99", "230 تنر"], "t_ocr": 0.36405741999988095, "img_id": "750.jpg"}
+{"pred": "945T155", "raw": "945T155", "format": "tunis", "ocr_conf": 0.9098636123143207, "low_conf": false, "frags": ["945 تونن 155"], "t_ocr": 0.29711457299708854, "img_id": "751.jpg"}
+{"pred": "12T139", "raw": "12T139", "format": "tunis", "ocr_conf": 0.10017617046833038, "low_conf": false, "frags": ["12", "ثان", "139ت"], "t_ocr": 0.598599089000345, "img_id": "754.jpg"}
+{"pred": "", "raw": "7367T132", "format": null, "ocr_conf": 0.6680978763535714, "low_conf": false, "frags": ["7367 تون 132"], "t_ocr": 0.41361984200193547, "img_id": "755.jpg"}
+{"pred": "123T6324", "raw": "123T6324", "format": "tunis", "ocr_conf": 0.9698814749717712, "low_conf": false, "frags": ["|.123", "تونىن", "6324"], "t_ocr": 0.5339084869992803, "img_id": "756.jpg"}
+{"pred": "132T7367", "raw": "132T7367", "format": "tunis", "ocr_conf": 0.6481733888482594, "low_conf": false, "frags": ["132", "7367 توذ "], "t_ocr": 0.4321817390009528, "img_id": "757.jpg"}
+{"pred": "30T841", "raw": "30T841", "format": "tunis", "ocr_conf": 0.6926696227130809, "low_conf": false, "frags": ["30", "زنن", "841"], "t_ocr": 0.47587497499989695, "img_id": "759.jpg"}
+{"pred": "133T9146", "raw": "133T9146", "format": "tunis", "ocr_conf": 0.9814936518669128, "low_conf": false, "frags": ["133", "س", "9146"], "t_ocr": 0.4228046079988417, "img_id": "76.jpg"}
+{"pred": "137T2", "raw": "137T2", "format": "tunis", "ocr_conf": 0.18381427009606688, "low_conf": false, "frags": ["137", "كا2"], "t_ocr": 0.30880499799968675, "img_id": "760.jpg"}
+{"pred": "106T2736", "raw": "106T2736", "format": "tunis", "ocr_conf": 0.9879677000425607, "low_conf": false, "frags": [".106", "2736"], "t_ocr": 0.32160074199782684, "img_id": "761.jpg"}
+{"pred": "77T0769", "raw": "77T0769", "format": "tunis", "ocr_conf": 0.4703421409552498, "low_conf": false, "frags": [":77", "ترذىن", "0769"], "t_ocr": 0.49842586800150457, "img_id": "762.jpg"}
+{"pred": "", "raw": "5333T108", "format": null, "ocr_conf": 0.8572043255073235, "low_conf": false, "frags": ["5333 توس 108|"], "t_ocr": 0.33749448099842994, "img_id": "763.jpg"}
+{"pred": "", "raw": "6937T177", "format": null, "ocr_conf": 0.2822503413106209, "low_conf": false, "frags": ["6937 تونن177"], "t_ocr": 0.2841716479997558, "img_id": "765.jpg"}
+{"pred": "", "raw": "3747T161", "format": null, "ocr_conf": 0.4792878129097756, "low_conf": false, "frags": ["3747 تونن 161"], "t_ocr": 0.2865741860005073, "img_id": "766.jpg"}
+{"pred": "299N", "raw": "299N", "format": "rs_nt", "ocr_conf": 0.9932972783633929, "low_conf": false, "frags": ["[", "تنن", "299"], "t_ocr": 0.4700391880032839, "img_id": "767.jpg"}
+{"pred": "9T3236", "raw": "9T3236", "format": "tunis", "ocr_conf": 0.43144188097112524, "low_conf": false, "frags": ["9/", "تونن", "3236_"], "t_ocr": 0.39719719699860434, "img_id": "768.jpg"}
+{"pred": "156T864", "raw": "156T864", "format": "tunis", "ocr_conf": 0.837928831577301, "low_conf": false, "frags": ["156", "تونىت", "864"], "t_ocr": 0.5185384489996068, "img_id": "769.jpg"}
+{"pred": "1T0", "raw": "1T0", "format": "tunis", "ocr_conf": 0.14338350296020508, "low_conf": false, "frags": ["ل1", "تونىن", "56آ0"], "t_ocr": 0.39608466700155986, "img_id": "770.jpg"}
+{"pred": "", "raw": "0105T131", "format": null, "ocr_conf": 0.4711849120524251, "low_conf": false, "frags": ["0105 قنن 131"], "t_ocr": 0.27914311900167377, "img_id": "771.jpg"}
+{"pred": "106T2131", "raw": "106T2131", "format": "tunis", "ocr_conf": 0.9988798499107361, "low_conf": false, "frags": ["106", "2131"], "t_ocr": 0.5329209960000298, "img_id": "772.jpg"}
+{"pred": "95T4837", "raw": "95T4837", "format": "tunis", "ocr_conf": 0.6926038997510228, "low_conf": false, "frags": ["95", "4837 تنن"], "t_ocr": 0.3613538300014625, "img_id": "774.jpg"}
+{"pred": "94T573", "raw": "94T573", "format": "tunis", "ocr_conf": 0.9893608339137951, "low_conf": false, "frags": ["94", "تونى", "573"], "t_ocr": 0.5173577099994873, "img_id": "775.jpg"}
+{"pred": "147T835", "raw": "147T835", "format": "tunis", "ocr_conf": 0.27382974592460146, "low_conf": false, "frags": ["147", "83٥ تونن"], "t_ocr": 0.31496483600130887, "img_id": "776.jpg"}
+{"pred": "182T1303", "raw": "182T1303", "format": "tunis", "ocr_conf": 0.6239431353752198, "low_conf": false, "frags": ["تونى 182", "1303"], "t_ocr": 0.43780427599995164, "img_id": "777.jpg"}
+{"pred": "172T9314", "raw": "172T9314", "format": "tunis", "ocr_conf": 0.6745943897804473, "low_conf": false, "frags": ["172", "تونىن", "9314"], "t_ocr": 0.47999849099869607, "img_id": "778.jpg"}
+{"pred": "194T3597", "raw": "194T3597", "format": "tunis", "ocr_conf": 0.25479763746261597, "low_conf": false, "frags": ["تونن 194", "3597"], "t_ocr": 0.3920449059987732, "img_id": "779.jpg"}
+{"pred": "72T5043", "raw": "72T5043", "format": "tunis", "ocr_conf": 0.9245956540107727, "low_conf": false, "frags": ["72", "تونىن", "5043"], "t_ocr": 0.46622512899921276, "img_id": "78.jpg"}
+{"pred": "95T2658", "raw": "95T2658", "format": "tunis", "ocr_conf": 0.9373811483383179, "low_conf": false, "frags": ["95", "انا", "2658"], "t_ocr": 0.6002906530011387, "img_id": "780.jpg"}
+{"pred": "27T9733", "raw": "27T9733", "format": "tunis", "ocr_conf": 0.3524956587500621, "low_conf": false, "frags": ["|27", "9733"], "t_ocr": 0.5259653339999204, "img_id": "782.jpg"}
+{"pred": "591T27", "raw": "591T27", "format": "tunis", "ocr_conf": 0.15901165370822534, "low_conf": false, "frags": ["٥91", ":[27 ونن"], "t_ocr": 0.33927736599798664, "img_id": "784.jpg"}
+{"pred": "96T59", "raw": "96T59", "format": "tunis", "ocr_conf": 0.3274523175637155, "low_conf": false, "frags": ["96", "59! قن"], "t_ocr": 0.32424043000355596, "img_id": "785.jpg"}
+{"pred": "13T73", "raw": "13T73", "format": "tunis", "ocr_conf": 0.24185195083681277, "low_conf": false, "frags": ["13 4 ا قنن ا73"], "t_ocr": 0.3431959459994687, "img_id": "786.jpg"}
+{"pred": "62T973", "raw": "62T973", "format": "tunis", "ocr_conf": 0.4441468104949677, "low_conf": false, "frags": [":62", "/973 تونىن"], "t_ocr": 0.3429564189973462, "img_id": "788.jpg"}
+{"pred": "15T5973", "raw": "15T5973", "format": "tunis", "ocr_conf": 0.2409034818134766, "low_conf": false, "frags": ["تاس 15", "/5973"], "t_ocr": 0.37429681700086803, "img_id": "789.jpg"}
+{"pred": "7T00", "raw": "7T00", "format": "tunis", "ocr_conf": 0.09983370162011664, "low_conf": false, "frags": ["٧", "00"], "t_ocr": 0.3418731760029914, "img_id": "79.jpg"}
+{"pred": "117T5940", "raw": "117T5940", "format": "tunis", "ocr_conf": 0.5429978370666504, "low_conf": false, "frags": [":117", "تونىن", "5940"], "t_ocr": 0.4288546989992028, "img_id": "790.jpg"}
+{"pred": "91T282", "raw": "91T282", "format": "tunis", "ocr_conf": 0.14922542320770346, "low_conf": false, "frags": ["[91", "282"], "t_ocr": 0.2764062880014535, "img_id": "791.jpg"}
+{"pred": "0T9397", "raw": "0T9397", "format": "tunis", "ocr_conf": 0.8214067151061535, "low_conf": false, "frags": ["0", "9397 تونن"], "t_ocr": 0.4119418769987533, "img_id": "792.jpg"}
+{"pred": "156T155", "raw": "156T155", "format": "tunis", "ocr_conf": 0.15752488854134702, "low_conf": false, "frags": ["156", "15٥"], "t_ocr": 0.31091742199714645, "img_id": "793.jpg"}
+{"pred": "9995N", "raw": "9995N", "format": "rs_nt", "ocr_conf": 0.5224782824516296, "low_conf": false, "frags": ["9995"], "t_ocr": 0.43334138199861627, "img_id": "794.jpg"}
+{"pred": "80T7950", "raw": "80T7950", "format": "tunis", "ocr_conf": 0.5242486000061035, "low_conf": false, "frags": ["80", "ز", "7950"], "t_ocr": 0.6310053749984945, "img_id": "795.jpg"}
+{"pred": "15T959", "raw": "15T959", "format": "tunis", "ocr_conf": 0.9227950001813823, "low_conf": false, "frags": ["1٥", "تونىن", "959"], "t_ocr": 0.45822135700291255, "img_id": "797.jpg"}
+{"pred": "7T5775", "raw": "7T5775", "format": "tunis", "ocr_conf": 0.4489421248435974, "low_conf": false, "frags": ["ا 7", "تونس", "5775"], "t_ocr": 0.49645615099871065, "img_id": "798.jpg"}
+{"pred": "137T0159", "raw": "137T0159", "format": "tunis", "ocr_conf": 0.883063793182373, "low_conf": false, "frags": ["137", "0159"], "t_ocr": 0.3298652090015821, "img_id": "799.jpg"}
+{"pred": "39T5090", "raw": "39T5090", "format": "tunis", "ocr_conf": 0.9557681062741327, "low_conf": false, "frags": ["39", "5090"], "t_ocr": 0.2873936979995051, "img_id": "8.jpg"}
+{"pred": "555T54", "raw": "555T54", "format": "tunis", "ocr_conf": 0.050003983080387115, "low_conf": false, "frags": ["٥5٥", "B54S"], "t_ocr": 0.36573723900073674, "img_id": "80.jpg"}
+{"pred": "62T6569", "raw": "62T6569", "format": "tunis", "ocr_conf": 0.9679343700408936, "low_conf": false, "frags": ["62", "تون", "6569"], "t_ocr": 0.4242664279991004, "img_id": "800.jpg"}
+{"pred": "117T7506", "raw": "117T7506", "format": "tunis", "ocr_conf": 0.9999223652223701, "low_conf": false, "frags": ["117", "تونىن", "7506"], "t_ocr": 0.48260843900061445, "img_id": "802.jpg"}
+{"pred": "0T9658", "raw": "0T9658", "format": "tunis", "ocr_conf": 0.3980311798456302, "low_conf": false, "frags": ["&0", "9658"], "t_ocr": 0.512289600999793, "img_id": "803.jpg"}
+{"pred": "90T8", "raw": "90T8", "format": "tunis", "ocr_conf": 0.558558464050293, "low_conf": false, "frags": ["90", "98(8"], "t_ocr": 0.3308408979974047, "img_id": "805.jpg"}
+{"pred": "1T117", "raw": "1T117", "format": "tunis", "ocr_conf": 0.329404886505891, "low_conf": false, "frags": ["1%39 تونن117"], "t_ocr": 0.31462733000080334, "img_id": "806.jpg"}
+{"pred": "71T72", "raw": "71T72", "format": "tunis", "ocr_conf": 0.2471868330674408, "low_conf": false, "frags": ["71", "تونن", "72"], "t_ocr": 0.4201949269991019, "img_id": "807.jpg"}
+{"pred": "76T1251", "raw": "76T1251", "format": "tunis", "ocr_conf": 0.9997207464034246, "low_conf": false, "frags": ["76", "1251"], "t_ocr": 0.2690241380005318, "img_id": "808.jpg"}
+{"pred": "106T2131", "raw": "106T2131", "format": "tunis", "ocr_conf": 0.5172190288135818, "low_conf": false, "frags": ["106", "2131"], "t_ocr": 0.41972239399910904, "img_id": "809.jpg"}
+{"pred": "143T09", "raw": "143T09", "format": "tunis", "ocr_conf": 0.10286308079957962, "low_conf": false, "frags": ["[143", "ونن", "|09"], "t_ocr": 0.43994920900149737, "img_id": "81.jpg"}
+{"pred": "15T8", "raw": "15T8", "format": "tunis", "ocr_conf": 0.6546311378479004, "low_conf": false, "frags": ["15", "49!8"], "t_ocr": 0.2576333100005286, "img_id": "810.jpg"}
+{"pred": "5N", "raw": "5N", "format": "rs_nt", "ocr_conf": 0.0325075839433433, "low_conf": false, "frags": ["٥"], "t_ocr": 0.5530150839986163, "img_id": "811.jpg"}
+{"pred": "", "raw": "5333T100", "format": null, "ocr_conf": 0.8258775528624104, "low_conf": false, "frags": ["5333 تون 100"], "t_ocr": 0.3382848440014641, "img_id": "812.jpg"}
+{"pred": "84T248", "raw": "84T248", "format": "tunis", "ocr_conf": 0.5721096396446228, "low_conf": false, "frags": ["تونىن 84", "248&"], "t_ocr": 0.44514774800336454, "img_id": "813.jpg"}
+{"pred": "45T6655", "raw": "45T6655", "format": "tunis", "ocr_conf": 0.1744592934846878, "low_conf": false, "frags": ["٤٥", "665٥"], "t_ocr": 0.29703620999862324, "img_id": "814.jpg"}
+{"pred": "", "raw": "6707T130", "format": null, "ocr_conf": 0.6298063483142681, "low_conf": false, "frags": ["6707 تونبن 130"], "t_ocr": 0.3642955030009034, "img_id": "815.jpg"}
+{"pred": "5T3095", "raw": "5T3095", "format": "tunis", "ocr_conf": 0.23210942743053523, "low_conf": false, "frags": ["٥", "3095 توننن"], "t_ocr": 0.348423110001022, "img_id": "816.jpg"}
+{"pred": "9T0557", "raw": "9T0557", "format": "tunis", "ocr_conf": 0.3060527375620034, "low_conf": false, "frags": ["9[", "تونن", "0557"], "t_ocr": 0.4092733310026233, "img_id": "817.jpg"}
+{"pred": "", "raw": "6404T84", "format": null, "ocr_conf": 0.3654315640571076, "low_conf": false, "frags": ["_6404 توض 84.|"], "t_ocr": 0.29365926399987075, "img_id": "818.jpg"}
+{"pred": "28T7", "raw": "28T7", "format": "tunis", "ocr_conf": 0.016255535223634914, "low_conf": false, "frags": ["~28", "7 6 7"], "t_ocr": 0.46864709700093954, "img_id": "819.jpg"}
+{"pred": "65T3330", "raw": "65T3330", "format": "tunis", "ocr_conf": 0.4099067747592926, "low_conf": false, "frags": ["65", "زلن", "3330"], "t_ocr": 0.3862991249989136, "img_id": "82.jpg"}
+{"pred": "1T15", "raw": "1T15", "format": "tunis", "ocr_conf": 0.13072766519907422, "low_conf": false, "frags": ["؟1", "تونن", "%15"], "t_ocr": 0.5465176040015649, "img_id": "820.jpg"}
+{"pred": "157T5783", "raw": "157T5783", "format": "tunis", "ocr_conf": 0.6380244074910058, "low_conf": false, "frags": ["تونىن 1٥7|", "5783"], "t_ocr": 0.4211869899991143, "img_id": "822.jpg"}
+{"pred": "126T4", "raw": "126T4", "format": "tunis", "ocr_conf": 0.6112399697303772, "low_conf": false, "frags": ["126", "61/4"], "t_ocr": 0.5699067239984288, "img_id": "823.jpg"}
+{"pred": "87T8179", "raw": "87T8179", "format": "tunis", "ocr_conf": 0.9412053363842902, "low_conf": false, "frags": ["87", "تقونس", ",8179"], "t_ocr": 0.5639818730014667, "img_id": "824.jpg"}
+{"pred": "52T6994", "raw": "52T6994", "format": "tunis", "ocr_conf": 0.999897301197052, "low_conf": false, "frags": ["52", "6994", "تونس"], "t_ocr": 0.5288053790027334, "img_id": "825.jpg"}
+{"pred": "", "raw": "153336228N", "format": null, "ocr_conf": 0.14572445368391446, "low_conf": false, "frags": ["|153٣36228"], "t_ocr": 0.2512592710008903, "img_id": "826.jpg"}
+{"pred": "15T05", "raw": "15T05", "format": "tunis", "ocr_conf": 0.012047999538481236, "low_conf": false, "frags": ["15", "0٥lق"], "t_ocr": 0.4052566200007277, "img_id": "828.jpg"}
+{"pred": "119T6", "raw": "119T6", "format": "tunis", "ocr_conf": 0.28113683890650254, "low_conf": false, "frags": ["119", "٦"], "t_ocr": 0.2497650170007546, "img_id": "83.jpg"}
+{"pred": "", "raw": "0427T70", "format": null, "ocr_conf": 0.23644380738553858, "low_conf": false, "frags": ["0427:تونن 70"], "t_ocr": 0.2721701109985588, "img_id": "830.jpg"}
+{"pred": "", "raw": "1523T177", "format": null, "ocr_conf": 0.9043457697439838, "low_conf": false, "frags": ["1523 تونس 177"], "t_ocr": 0.30570863599859877, "img_id": "831.jpg"}
+{"pred": "105T29", "raw": "105T29", "format": "tunis", "ocr_conf": 0.48052331805229187, "low_conf": false, "frags": [":105", "لاي", "29"], "t_ocr": 0.504118863002077, "img_id": "832.jpg"}
+{"pred": "", "raw": "5333T108", "format": null, "ocr_conf": 0.6791578618943533, "low_conf": false, "frags": ["5333 توسن 108"], "t_ocr": 0.28381016300045303, "img_id": "833.jpg"}
+{"pred": "", "raw": "4790T143", "format": null, "ocr_conf": 0.3947729371324308, "low_conf": false, "frags": ["4790 تونن 143"], "t_ocr": 0.41919364600107656, "img_id": "834.jpg"}
+{"pred": "91T1493", "raw": "91T1493", "format": "tunis", "ocr_conf": 0.4828135669231415, "low_conf": false, "frags": [".91", "تونس", "1493"], "t_ocr": 0.5008237779984483, "img_id": "835.jpg"}
+{"pred": "489T104", "raw": "489T104", "format": "tunis", "ocr_conf": 0.47787708702467047, "low_conf": false, "frags": ["489 توس 104"], "t_ocr": 0.3049756239997805, "img_id": "837.jpg"}
+{"pred": "104T0276", "raw": "104T0276", "format": "tunis", "ocr_conf": 0.2919108381068695, "low_conf": false, "frags": ["تون 104", "0276_"], "t_ocr": 0.38262706399837043, "img_id": "838.jpg"}
+{"pred": "75T7729", "raw": "75T7729", "format": "tunis", "ocr_conf": 0.2891981656548023, "low_conf": false, "frags": ["7٥", "تل", "7729"], "t_ocr": 0.4230151970004954, "img_id": "839.jpg"}
+{"pred": "106T2131", "raw": "106T2131", "format": "tunis", "ocr_conf": 0.9663400570909516, "low_conf": false, "frags": ["106", "2131"], "t_ocr": 0.4036031380019267, "img_id": "84.jpg"}
+{"pred": "", "raw": "5289T62", "format": null, "ocr_conf": 0.49506963798126014, "low_conf": false, "frags": ["5289 ةن 62"], "t_ocr": 0.3771055430006527, "img_id": "840.jpg"}
+{"pred": "", "raw": "8723T53", "format": null, "ocr_conf": 0.34477522539920524, "low_conf": false, "frags": ["8723توس53"], "t_ocr": 0.3373570080002537, "img_id": "842.jpg"}
+{"pred": "", "raw": "0434T112", "format": null, "ocr_conf": 0.6753557221554127, "low_conf": false, "frags": ["0434 تونس 112"], "t_ocr": 0.2977143169991905, "img_id": "843.jpg"}
+{"pred": "156T145", "raw": "156T145", "format": "tunis", "ocr_conf": 0.15774104917998216, "low_conf": false, "frags": ["156", "انر", "145I"], "t_ocr": 0.5504975299991202, "img_id": "846.jpg"}
+{"pred": "106T2131", "raw": "106T2131", "format": "tunis", "ocr_conf": 0.1630682186349172, "low_conf": false, "frags": ["106", "ن", "2131;"], "t_ocr": 0.5132371740000963, "img_id": "847.jpg"}
+{"pred": "9T12", "raw": "9T12", "format": "tunis", "ocr_conf": 0.6136518317195452, "low_conf": false, "frags": ["[9", "فن", "]12"], "t_ocr": 0.49765938900236506, "img_id": "848.jpg"}
+{"pred": "180T4220", "raw": "180T4220", "format": "tunis", "ocr_conf": 0.5750641264676951, "low_conf": false, "frags": ["180", "تونن", "4220"], "t_ocr": 0.4470117950004351, "img_id": "849.jpg"}
+{"pred": "", "raw": "5826T178", "format": null, "ocr_conf": 0.6313366867019954, "low_conf": false, "frags": ["5826 قونن 178"], "t_ocr": 0.5500892270028999, "img_id": "85.jpg"}
+{"pred": "5T5", "raw": "5T5", "format": "tunis", "ocr_conf": 0.09417480335324806, "low_conf": false, "frags": ["تن5ذا", "خخت5"], "t_ocr": 0.45469122500071535, "img_id": "850.jpg"}
+{"pred": "", "raw": "1332T749", "format": null, "ocr_conf": 0.5933781865094857, "low_conf": false, "frags": ["1332 تونن749"], "t_ocr": 0.36605223399965325, "img_id": "851.jpg"}
+{"pred": "170T7645", "raw": "170T7645", "format": "tunis", "ocr_conf": 0.9989365151034532, "low_conf": false, "frags": ["170", "تونىن", "7645"], "t_ocr": 0.4231577280006604, "img_id": "853.jpg"}
+{"pred": "175T70", "raw": "175T70", "format": "tunis", "ocr_conf": 0.03442349498437774, "low_conf": false, "frags": ["تنن 175", "7]70ت"], "t_ocr": 0.46359024999765097, "img_id": "854.jpg"}
+{"pred": "0N", "raw": "0N", "format": "rs_nt", "ocr_conf": 0.049019779726775244, "low_conf": false, "frags": ["IRق0نخ"], "t_ocr": 0.41269971600195277, "img_id": "855.jpg"}
+{"pred": "", "raw": "9960T61", "format": null, "ocr_conf": 0.4003259040014533, "low_conf": false, "frags": ["9960تونن61["], "t_ocr": 0.3458028720015136, "img_id": "856.jpg"}
+{"pred": "86T205", "raw": "86T205", "format": "tunis", "ocr_conf": 0.3687351030547683, "low_conf": false, "frags": ["86", "وس", "20٥"], "t_ocr": 0.35972953099917504, "img_id": "857.jpg"}
+{"pred": "555T55", "raw": "555T55", "format": "tunis", "ocr_conf": 0.04979672655463219, "low_conf": false, "frags": ["٥5٥", "؟[٥5"], "t_ocr": 0.373695771999337, "img_id": "858.jpg"}
+{"pred": "115T7821", "raw": "115T7821", "format": "tunis", "ocr_conf": 0.9671052807156538, "low_conf": false, "frags": ["115", "تونىن", "7821"], "t_ocr": 0.5568560559986508, "img_id": "859.jpg"}
+{"pred": "111T415", "raw": "111T415", "format": "tunis", "ocr_conf": 0.19506599009037018, "low_conf": false, "frags": ["1١1", "تونىن", "415{"], "t_ocr": 0.42194018900045194, "img_id": "86.jpg"}
+{"pred": "72T7706", "raw": "72T7706", "format": "tunis", "ocr_conf": 0.49729112477389514, "low_conf": false, "frags": ["72", "و", "7706"], "t_ocr": 0.6299238270003116, "img_id": "860.jpg"}
+{"pred": "179T7121", "raw": "179T7121", "format": "tunis", "ocr_conf": 0.8295829892158508, "low_conf": false, "frags": ["179", "تونىن", "7121"], "t_ocr": 0.41249294799854397, "img_id": "861.jpg"}
+{"pred": "19T9770", "raw": "19T9770", "format": "tunis", "ocr_conf": 0.7292068018490141, "low_conf": false, "frags": ["19", "تونن", "9770"], "t_ocr": 0.37277478400210384, "img_id": "863.jpg"}
+{"pred": "", "raw": "3160T163", "format": null, "ocr_conf": 0.3324011990262374, "low_conf": false, "frags": ["3160 توئن 163"], "t_ocr": 0.261770904999139, "img_id": "864.jpg"}
+{"pred": "128T9146", "raw": "128T9146", "format": "tunis", "ocr_conf": 0.6281657540164529, "low_conf": false, "frags": ["تونىن 128", "9146"], "t_ocr": 0.3940911089994188, "img_id": "865.jpg"}
+{"pred": "78T140", "raw": "78T140", "format": "tunis", "ocr_conf": 0.9977774046941152, "low_conf": false, "frags": ["78", "تونىن", "140"], "t_ocr": 0.42883585299932747, "img_id": "866.jpg"}
+{"pred": "7T366", "raw": "7T366", "format": "tunis", "ocr_conf": 0.6054408887373232, "low_conf": false, "frags": ["ا7", "366"], "t_ocr": 0.3168827480003529, "img_id": "868.jpg"}
+{"pred": "9T55", "raw": "9T55", "format": "tunis", "ocr_conf": 0.6053619037096638, "low_conf": false, "frags": ["9", "5٥"], "t_ocr": 0.2914270069995837, "img_id": "869.jpg"}
+{"pred": "", "raw": "3222T153", "format": null, "ocr_conf": 0.28634910863165663, "low_conf": false, "frags": ["3222تن153["], "t_ocr": 0.3248842870016233, "img_id": "87.jpg"}
+{"pred": "", "raw": "8796T157", "format": null, "ocr_conf": 0.7559122993471635, "low_conf": false, "frags": ["8796 تونن 157:"], "t_ocr": 0.26484466799956863, "img_id": "870.jpg"}
+{"pred": "", "raw": "155T49241", "format": null, "ocr_conf": 0.32266550128330523, "low_conf": false, "frags": ["1٥5", "توش", "49241"], "t_ocr": 0.45654572299827123, "img_id": "872.jpg"}
+{"pred": "", "raw": "4041T160", "format": null, "ocr_conf": 0.72695286357932, "low_conf": false, "frags": ["4041 تونن 160"], "t_ocr": 0.22771520700189285, "img_id": "873.jpg"}
+{"pred": "56T1609", "raw": "56T1609", "format": "tunis", "ocr_conf": 0.2510341665676525, "low_conf": false, "frags": ["ن56", "1609"], "t_ocr": 0.32031846300014877, "img_id": "874.jpg"}
+{"pred": "116T6898", "raw": "116T6898", "format": "tunis", "ocr_conf": 0.8669297099113464, "low_conf": false, "frags": [".116", "6898"], "t_ocr": 0.29338899299909826, "img_id": "875.jpg"}
+{"pred": "16T5864", "raw": "16T5864", "format": "tunis", "ocr_conf": 0.7726389413452672, "low_conf": false, "frags": ["16/", "تونىن", "5864"], "t_ocr": 0.4238788660004502, "img_id": "877.jpg"}
+{"pred": "125T7725", "raw": "125T7725", "format": "tunis", "ocr_conf": 0.9980483055114746, "low_conf": false, "frags": ["125", "لن", "7725"], "t_ocr": 0.563457363001362, "img_id": "879.jpg"}
+{"pred": "", "raw": "6950T1", "format": null, "ocr_conf": 0.6146579650187411, "low_conf": false, "frags": ["6950 نوس 01 1|"], "t_ocr": 0.3325885640006163, "img_id": "88.jpg"}
+{"pred": "23T6", "raw": "23T6", "format": "tunis", "ocr_conf": 0.13709719595655365, "low_conf": false, "frags": ["ا 23 ذزن5 6"], "t_ocr": 0.28970748400024604, "img_id": "880.jpg"}
+{"pred": "182T1135", "raw": "182T1135", "format": "tunis", "ocr_conf": 0.5459853524477483, "low_conf": false, "frags": ["182", "1135"], "t_ocr": 0.2577548980007123, "img_id": "881.jpg"}
+{"pred": "", "raw": "7951T149", "format": null, "ocr_conf": 0.9036810076062756, "low_conf": false, "frags": ["7951 تنن 149"], "t_ocr": 0.2900392789997568, "img_id": "882.jpg"}
+{"pred": "760N", "raw": "760N", "format": "rs_nt", "ocr_conf": 0.08868844361594067, "low_conf": false, "frags": ["760"], "t_ocr": 0.2643954070008476, "img_id": "883.jpg"}
+{"pred": "", "raw": "3718T153", "format": null, "ocr_conf": 0.5725244902916731, "low_conf": false, "frags": ["3718 قونر 153"], "t_ocr": 0.4141189869988011, "img_id": "884.jpg"}
+{"pred": "101T2562", "raw": "101T2562", "format": "tunis", "ocr_conf": 0.25298965869401663, "low_conf": false, "frags": ["101", "2562 تونسن"], "t_ocr": 0.4054131570010213, "img_id": "885.jpg"}
+{"pred": "", "raw": "5102T167", "format": null, "ocr_conf": 0.5679448140389833, "low_conf": false, "frags": ["5102 تونس 167"], "t_ocr": 0.2904606270021759, "img_id": "886.jpg"}
+{"pred": "0T6", "raw": "0T6", "format": "tunis", "ocr_conf": 0.3802488753661867, "low_conf": false, "frags": ["0 23 3 ونىن 5 6"], "t_ocr": 0.315856770001119, "img_id": "888.jpg"}
+{"pred": "", "raw": "1451T103", "format": null, "ocr_conf": 0.2138496400984492, "low_conf": false, "frags": ["1451 تزنن103"], "t_ocr": 0.28760236400194117, "img_id": "89.jpg"}
+{"pred": "5T6", "raw": "5T6", "format": "tunis", "ocr_conf": 0.12495861202478409, "low_conf": false, "frags": ["5", "05%6"], "t_ocr": 0.27138316000127816, "img_id": "890.jpg"}
+{"pred": "", "raw": "6730T15", "format": null, "ocr_conf": 0.2785111754302421, "low_conf": false, "frags": ["6730 تونن15"], "t_ocr": 0.280177911001374, "img_id": "891.jpg"}
+{"pred": "", "raw": "1077T130", "format": null, "ocr_conf": 0.7262184267273758, "low_conf": false, "frags": ["1077 قونن 130"], "t_ocr": 0.271060093997221, "img_id": "892.jpg"}
+{"pred": "123T747", "raw": "123T747", "format": "tunis", "ocr_conf": 0.24885102660522687, "low_conf": false, "frags": ["ون 123", "|747:"], "t_ocr": 0.3392355210016831, "img_id": "893.jpg"}
+{"pred": "165T895", "raw": "165T895", "format": "tunis", "ocr_conf": 0.14005675755519492, "low_conf": false, "frags": ["تقنت 165", "895"], "t_ocr": 0.3916786489971855, "img_id": "894.jpg"}
+{"pred": "", "raw": "0979T162", "format": null, "ocr_conf": 0.21939936809229751, "low_conf": false, "frags": ["0979تنن162"], "t_ocr": 0.2639492779999273, "img_id": "895.jpg"}
+{"pred": "03679N", "raw": "03679N", "format": "rs_nt", "ocr_conf": 0.7393854369948363, "low_conf": false, "frags": ["[03679"], "t_ocr": 0.19740140400244854, "img_id": "896.jpg"}
+{"pred": "62T3927", "raw": "62T3927", "format": "tunis", "ocr_conf": 0.999817670946651, "low_conf": false, "frags": ["62", "تونس", "3927"], "t_ocr": 0.4983271339988278, "img_id": "897.jpg"}
+{"pred": "65T6646", "raw": "65T6646", "format": "tunis", "ocr_conf": 0.26843690872192383, "low_conf": false, "frags": ["/:65", "نوىى", "6646"], "t_ocr": 0.4258761599994614, "img_id": "898.jpg"}
+{"pred": "170T7769", "raw": "170T7769", "format": "tunis", "ocr_conf": 0.3765751226166842, "low_conf": false, "frags": ["170", "7769 تونىن"], "t_ocr": 0.362551276000886, "img_id": "899.jpg"}
+{"pred": "", "raw": "6832T157", "format": null, "ocr_conf": 0.4658531828152821, "low_conf": false, "frags": ["6832 تونىت 157"], "t_ocr": 0.3821702239984006, "img_id": "9.jpg"}
+{"pred": "70T8569", "raw": "70T8569", "format": "tunis", "ocr_conf": 0.3439060479738483, "low_conf": false, "frags": ["70", "تونى", "8569:"], "t_ocr": 0.6065626029994746, "img_id": "90.jpg"}
+{"pred": "180T228", "raw": "180T228", "format": "tunis", "ocr_conf": 0.6040647625923157, "low_conf": false, "frags": ["180", "قون", "228"], "t_ocr": 0.37017817699961597, "img_id": "900.jpg"}
+{"pred": "", "raw": "2225T873", "format": null, "ocr_conf": 0.1864103272671145, "low_conf": false, "frags": ["2225ة873"], "t_ocr": 0.2638783219990728, "img_id": "901.jpg"}
+{"pred": "106T2131", "raw": "106T2131", "format": "tunis", "ocr_conf": 0.3484545648097992, "low_conf": false, "frags": ["106", "تونن", "2131"], "t_ocr": 0.5117294249976112, "img_id": "902.jpg"}
+{"pred": "", "raw": "6505T109", "format": null, "ocr_conf": 0.9115183926041318, "low_conf": false, "frags": ["6505 تونن 109"], "t_ocr": 0.28683891099717584, "img_id": "903.jpg"}
+{"pred": "", "raw": "2854T177", "format": null, "ocr_conf": 0.41833284547535843, "low_conf": false, "frags": ["2854 ;ئن 177"], "t_ocr": 0.30896451299850014, "img_id": "904.jpg"}
+{"pred": "", "raw": "4018T75", "format": null, "ocr_conf": 0.5203949797892118, "low_conf": false, "frags": ["4018 تونن75"], "t_ocr": 0.2811334940015513, "img_id": "905.jpg"}
+{"pred": "909T527", "raw": "909T527", "format": "tunis", "ocr_conf": 0.07927368727279346, "low_conf": false, "frags": ["909/ تون ٥27"], "t_ocr": 0.49446811099915067, "img_id": "906.jpg"}
+{"pred": "", "raw": "9979T162", "format": null, "ocr_conf": 0.7382462755587383, "low_conf": false, "frags": ["9979 تونن 162"], "t_ocr": 0.41529833000095095, "img_id": "907.jpg"}
+{"pred": "8T6", "raw": "8T6", "format": "tunis", "ocr_conf": 0.05979124986798993, "low_conf": false, "frags": ["٨", "٧", "آ٦"], "t_ocr": 0.5447915279983135, "img_id": "908.jpg"}
+{"pred": "79T666", "raw": "79T666", "format": "tunis", "ocr_conf": 0.5948235245036739, "low_conf": false, "frags": ["تنز 79", "666"], "t_ocr": 0.32204498200007947, "img_id": "91.jpg"}
+{"pred": "106T2131", "raw": "106T2131", "format": "tunis", "ocr_conf": 0.6164217591285706, "low_conf": false, "frags": ["106", "2131"], "t_ocr": 0.5345438820004347, "img_id": "910.jpg"}
+{"pred": "", "raw": "6516T756", "format": null, "ocr_conf": 0.2605011990424646, "low_conf": false, "frags": ["6516 ت3نن756"], "t_ocr": 0.3367781660017499, "img_id": "92.jpg"}
+{"pred": "95T1", "raw": "95T1", "format": "tunis", "ocr_conf": 0.4379519646567811, "low_conf": false, "frags": ["تونىن 9٥", "1"], "t_ocr": 0.34945793700171635, "img_id": "93.jpg"}
+{"pred": "", "raw": "09790T01", "format": null, "ocr_conf": 0.052537566905630675, "low_conf": false, "frags": ["0979٠؛ز0١|"], "t_ocr": 0.36865618899901165, "img_id": "94.jpg"}
+{"pred": "193T0707", "raw": "193T0707", "format": "tunis", "ocr_conf": 0.18292401837692024, "low_conf": false, "frags": ["19٣", "0707"], "t_ocr": 0.40538351600116584, "img_id": "95.jpg"}
+{"pred": "92T589", "raw": "92T589", "format": "tunis", "ocr_conf": 0.9998222258108769, "low_conf": false, "frags": ["92", "589"], "t_ocr": 0.2755936670000665, "img_id": "96.jpg"}
+{"pred": "555T706", "raw": "555T706", "format": "tunis", "ocr_conf": 0.3951692853798542, "low_conf": false, "frags": ["٥٥٥", "706"], "t_ocr": 0.2752279599990288, "img_id": "97.jpg"}
+{"pred": "87T7369", "raw": "87T7369", "format": "tunis", "ocr_conf": 0.6016785505456748, "low_conf": false, "frags": ["87", "تونن", "7369"], "t_ocr": 0.4044215729991265, "img_id": "98.jpg"}

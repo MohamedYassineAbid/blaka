@@ -1,0 +1,27 @@
+{
+ "enhance": "",
+ "vehicle_model": "/home/abid/Documents/Car-Detection/models/yolo11n.pt",
+ "vehicle_classes": [
+  2,
+  3,
+  5,
+  7
+ ],
+ "vehicle_mode": "always",
+ "plate_model": "/home/abid/Documents/Car-Detection/models/Matricule_Yolov11m.pt",
+ "plate_conf": 0.25,
+ "crop_pad": 0.0,
+ "preprocess": "up2+gray",
+ "ocr_engine": "easyocr",
+ "ocr_kwargs": {
+  "langs": [
+   "ar",
+   "en"
+  ],
+  "allowlist": null,
+  "width_ths": 0.05
+ },
+ "group_rule": "outer",
+ "confusion": false,
+ "min_conf": null
+}
