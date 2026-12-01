@@ -167,7 +167,7 @@ annotated video need `ffmpeg` (`sudo apt install ffmpeg`).
 | Zindi, Tunisian licence plates (detection) | 900 car photos, one plate box each | Plate detector fine-tuning, end-to-end evaluation |
 | Zindi, Tunisian licence plates (recognition) | 900 plate crops with their text | CRNN training and evaluation |
 | Roboflow “data science” v1 (`fedi-qhzfy/data-science-eif4x`) | 240 photos, MIT | Trained the starting plate model |
-| [fedei10/Car-Detection](https://github.com/fedei10/Car-Detection) | `Matricule_Yolov11m.pt` + 8 phone videos | Starting plate model, video test |
+| Earlier project work | `Matricule_Yolov11m.pt` + 8 phone videos | Starting plate model, video test |
 | COCO, via Ultralytics | `yolo11m.pt` | Car detector, used as is |
 
 The raw files are in `dataset/` and the frozen split is in `data/splits/splits.csv`. Details are in [`docs/data_inspection.md`](docs/data_inspection.md):
@@ -250,7 +250,6 @@ Before committing, run `nbstripout --install --attributes .gitattributes` once s
 
 ## Credits and licences
 
-- **Starting point:** [fedei10/Car-Detection](https://github.com/fedei10/Car-Detection), © 2024 fedi belakhal, MIT (see [`LICENSE`](LICENSE)). It provided the starting plate model and the test videos.
 - **Data:** Zindi Tunisian licence plate datasets (detection and recognition), and Roboflow “data science” v1 (MIT; its images carry a Tayara.tn watermark).
 - **Libraries and models:**
   - [Ultralytics YOLO11 and ByteTrack](https://github.com/ultralytics/ultralytics), AGPL-3.0. Distributing a combined work requires complying with AGPL terms.
