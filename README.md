@@ -53,6 +53,20 @@ Each run is cached in `outputs/<run>/`; delete a folder to recompute it. Noteboo
 weights `models/plate_zindi_ft.pt` and `models/crnn_plate.pt`, which the final pipeline needs. Both are committed,
 so those notebooks skip training (delete a weight file to retrain it). Approximate time on a GTX 1650: ~1.5 h (plate fine-tuning ~50 min).
 
+## Web demo (upload, live streams, phone camera)
+```bash
+python -m app.server                     # then open http://localhost:8000
+python -m app.server --host 0.0.0.0      # also reachable from other devices on the network
+```
+- **Upload video**: drop a file. It is processed with live preview; then the annotated video plays in the page and the plates can be downloaded as CSV.
+- **Live stream**: paste a YouTube live link, an HLS `.m3u8`, `rtsp://` or HTTP MJPEG URL, or type `0` for the webcam.
+  For a phone camera, install an IP-camera app (e.g. "IP Webcam" on Android) and paste its URL, e.g. `http://192.168.1.20:8080/video`.
+- **Sample clips**: one click on any video in `testvideos/`.
+
+Each car gets a ByteTrack id; its plate is the weighted vote of the sharpest crops (same code as `scripts/demo.py`).
+One job runs at a time; results are saved in `outputs/web/<job id>/`. Install `ffmpeg` (`sudo apt install ffmpeg`)
+for YouTube links and for playing the annotated video in the browser. The model reads Tunisian plates only.
+
 ## Run on your own image or video
 ```bash
 python scripts/demo.py path/to/car.jpg       # prints the plate, writes outputs/demo/car.jpg

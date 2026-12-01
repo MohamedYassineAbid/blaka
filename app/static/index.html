@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ALPR Tunisia · live plate reader</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='2' y='9' width='28' height='14' rx='3' fill='%23111' stroke='%23fff' stroke-width='2'/></svg>">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="brand">
+      <span class="brand-plate" aria-hidden="true"><b>TN</b></span>
+      <div>
+        <h1>ALPR Tunisia</h1>
+        <p>Vehicle tracking and plate reading on video and live streams</p>
+      </div>
+    </div>
+    <div class="bar-right">
+      <span id="engine" class="pill">Loading models…</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="stage">
+      <div class="viewer" id="viewer">
+        <img id="feed" alt="Annotated video feed" hidden>
+        <video id="result" controls playsinline hidden></video>
+        <div class="empty" id="empty">
+          <p class="empty-title">No video running</p>
+          <p>Upload a video, connect a live stream, or try one of the sample clips below.</p>
+        </div>
+        <div class="hud" id="hud" hidden>
+          <span class="badge" id="badge"></span>
+          <span class="hud-label" id="hudLabel"></span>
+          <span class="hud-stats" id="hudStats"></span>
+        </div>
+        <div class="progress" id="progress" hidden><span id="progressBar"></span></div>
+      </div>
+
+      <div class="job-row" id="jobRow" hidden>
+        <div class="job-msg" id="jobMsg"></div>
+        <div class="job-actions">
+          <button class="btn ghost" id="toggleView" hidden>Show live preview</button>
+          <a class="btn ghost" id="dlVideo" hidden download>Download video</a>
+          <button class="btn danger" id="stopBtn" hidden>Stop</button>
+        </div>
+      </div>
+
+      <div class="panel sources">
+        <div class="tabs" role="tablist">
+          <button role="tab" class="tab active" data-tab="upload" aria-selected="true">Upload video</button>
+          <button role="tab" class="tab" data-tab="live" aria-selected="false">Live stream</button>
+          <button role="tab" class="tab" data-tab="samples" aria-selected="false">Sample clips</button>
+        </div>
+
+        <div class="tabpane" data-pane="upload">
+          <label class="drop" id="drop">
+            <input type="file" id="fileInput" accept="video/*,.mp4,.mov,.avi,.mkv,.webm,.m4v" hidden>
+            <span class="drop-title">Drop a video here or <u>choose a file</u></span>
+            <span class="drop-sub">MP4, MOV, AVI, MKV or WebM. It is processed on this computer and never sent elsewhere.</span>
+            <span class="upbar" id="upbar" hidden><span id="upbarFill"></span></span>
+          </label>
+        </div>
+
+        <div class="tabpane" data-pane="live" hidden>
+          <form class="live-form" id="liveForm">
+            <input id="liveUrl" type="text" autocomplete="off" spellcheck="false"
+                   placeholder="https://youtube.com/watch?v=…  ·  rtsp://…  ·  http://192.168.1.20:8080/video  ·  0">
+            <button class="btn primary" type="submit">Connect</button>
+          </form>
+          <dl class="hints">
+            <div><dt>Phone as camera</dt><dd>Install an IP-camera app (e.g. “IP Webcam” on Android), start the server, and paste its video URL, like <code>http://192.168.1.20:8080/video</code>. Phone and computer must be on the same Wi-Fi.</dd></div>
+            <div><dt>Webcam</dt><dd>Type <code>0</code> for the built-in camera, <code>1</code> for the next one.</dd></div>
+            <div><dt>Public streams</dt><dd>YouTube live links, HLS <code>.m3u8</code>, RTSP and HTTP MJPEG cameras.</dd></div>
+          </dl>
+          <p class="note">The model reads <b>Tunisian plates only</b>. On foreign streams it still tracks cars and boxes plates, but won’t read the text. Wide traffic cameras are usually too far away to read any plate.</p>
+        </div>
+
+        <div class="tabpane" data-pane="samples" hidden>
+          <div class="samples" id="samples"></div>
+          <p class="note">Phone clips of Tunisian traffic, from the project’s <code>testvideos/</code> folder.</p>
+        </div>
+      </div>
+    </section>
+
+    <aside class="panel plates">
+      <div class="plates-head">
+        <h2>Plates read <span class="count" id="count">0</span></h2>
+        <a class="btn ghost small" id="dlCsv" hidden download>CSV</a>
+      </div>
+      <ol class="plate-list" id="plateList"></ol>
+      <div class="plates-empty" id="platesEmpty">
+        <p>Plates appear here as soon as a car’s plate is read with enough confidence.</p>
+        <p class="legend"><span class="key veh"></span>tracked car <span class="key plt"></span>detected plate</p>
+      </div>
+    </aside>
+  </main>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

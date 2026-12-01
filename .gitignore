@@ -18,6 +18,7 @@ runs/
 outputs/video/
 outputs/video_old_labels/
 outputs/demo/
+outputs/web/
 
 # --- Env / secrets ---
 .venv/
