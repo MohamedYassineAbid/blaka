@@ -112,7 +112,7 @@ frozen to fit a 4 GB GPU, up to 30 epochs with early stopping (patience 10). It 
 ## Quick start
 
 ```bash
-git clone https://github.com/MohamedYassineAbid/plates-detection.git && cd plates-detection
+git clone https://github.com/MohamedYassineAbid/blaka.git && cd blaka
 python3 -m venv .venv && source .venv/bin/activate          # Windows: .venv\Scripts\activate
 
 # PyTorch: pick ONE
