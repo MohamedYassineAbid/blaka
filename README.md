@@ -1,6 +1,6 @@
 <div align="center">
 
-# Lawha · لوحة
+# Blaka · بلاكة
 ### Tunisian licence plate recognition for photos, video and live streams
 
 ![Python](https://img.shields.io/badge/python-3.14-3776AB?logo=python&logoColor=white)
@@ -11,13 +11,13 @@
 
 **81.1 % end-to-end exact match** on an untouched test split · **0.037 s / image** on a GTX 1650 · trained weights included
 
-<img src="docs/images/video_annotated.jpg" alt="A phone video of a Tunisian street annotated by Lawha: cars in blue boxes with track ids and plate readings, plates in green boxes" width="820">
+<img src="docs/images/video_annotated.jpg" alt="A phone video of a Tunisian street annotated by Blaka: cars in blue boxes with track ids and plate readings, plates in green boxes" width="820">
 
 </div>
 
 ---
 
-Lawha finds Tunisian licence plates and reads them in full, including the Arabic word in the middle. It handles both national formats:
+Blaka finds Tunisian licence plates and reads them in full, including the Arabic word in the middle. It handles both national formats:
 
 | Format | Example | Label in code |
 |---|---|---|
@@ -43,7 +43,7 @@ trained models are committed, so you can run it straight after installing, witho
 Measured once, at the end, on the **untouched test split**: 106 full photos and 136 plate crops. No plate in the test split appears in training
 or validation (notebook `10`).
 
-| Metric | First run (v1) | Lawha |
+| Metric | First run (v1) | Blaka |
 |---|---:|---:|
 | Plate detection AP50 | 0.963 | **0.990** |
 | OCR exact match on plate crops | 4.4 % | **84.6 %** |
@@ -144,7 +144,7 @@ print(result["text"], result["display"])    # 124T4938  124 تونس 4938
 
 ## Web platform
 
-<img src="docs/images/web_demo.jpg" alt="The Lawha web platform processing a phone video, with the plate list on the right" width="820">
+<img src="docs/images/web_demo.jpg" alt="The Blaka web platform processing a phone video, with the plate list on the right" width="820">
 
 ```bash
 python -m app.server                    # http://localhost:8000
